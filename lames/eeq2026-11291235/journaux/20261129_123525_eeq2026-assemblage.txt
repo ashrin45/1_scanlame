@@ -1,0 +1,24 @@
+[    0.0s] segment 2/2 : objectif x10, 42 images entre 257 s et 303 s
+[    0.0s] 42 images candidates
+[    0.6s] profondeur désactivée : à chaque arrêt de platine, l'image la plus nette est gardée
+[    0.6s] netteté médiane 154.8, seuil 61.9
+[    0.8s] 16 images retenues (nettes, non redondantes)
+[    1.0s] flat-field : médiane temporelle de 16 images (vignettage et poussières fixes de l'oculaire)
+[    2.5s] aberration chromatique : échelle R 1.0005, B 0.9990
+[    2.6s] balance des blancs : blanc estimé par image, lissé sur 9 images (variation max 2 %)
+[    3.7s] prétraitement terminé, 16 images, recalage à 900 x 1200
+[    5.4s] points SIFT : 4538 par image en moyenne
+[    5.4s] 108 paires à tester
+[   23.0s] 68 paires valides
+[   24.3s] 4 paire(s) recalée(s) par corrélation d'images (champs répétitifs ou pauvres en points)
+[   24.8s] distorsion radiale k1 = -0.0140 (résidu 1.11 px contre 1.26 px sans correction)
+[   24.8s] composantes : [16] -> on assemble la n°0 : 16 images
+[   25.1s] échelles relatives après ajustement : min 0.989, max 1.037
+[   25.1s] ajustement global : 9696 correspondances, 15 images
+[   25.2s] compensation photométrique : écart de gain max 2.6 %
+[   25.2s] recalage : erreur médiane 1.28 px (échelle recalage), max 4.46
+[   25.3s] mosaïque 3624 x 4357
+[   43.6s] composition : 6 tuiles en 18 s
+[   43.9s] rognage automatique proposé : 2848 x 3968 px (72 % de la mosaïque, 81 % de la couverture)
+[   43.9s] qualité : note A (aucune remarque)
+[   43.9s] terminé : pano.jpg 3624 x 4357 , 16 images utilisées sur 16
