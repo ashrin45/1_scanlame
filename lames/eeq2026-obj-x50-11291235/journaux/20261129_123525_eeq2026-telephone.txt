@@ -1,0 +1,1551 @@
+     0.000  ScanLame 0.66 démarré sur samsung SM-S938B (Android 17)
+   139.545  réglages enregistrés
+   140.492  liaison : caméra logique 0, module physique 6, analyse 640x480, photo 4080x3060
+   140.961  réglages appliqués : zoom 1.0 (recadrage), AF/AE auto, EV 0
+   140.976  masque oculaire : 100 % du cadre utile (p95 126)
+   141.393  masque oculaire : 100 % du cadre utile (p95 224)
+   141.655  masque oculaire : 99 % du cadre utile (p95 199)
+   141.925  masque oculaire : 100 % du cadre utile (p95 199)
+   142.199  masque oculaire : 100 % du cadre utile (p95 203)
+   142.462  masque oculaire : 100 % du cadre utile (p95 190)
+   142.724  masque oculaire : 100 % du cadre utile (p95 178)
+   142.997  masque oculaire : 100 % du cadre utile (p95 190)
+   143.259  masque oculaire : 100 % du cadre utile (p95 219)
+   143.527  masque oculaire : 100 % du cadre utile (p95 193)
+   143.802  masque oculaire : 100 % du cadre utile (p95 175)
+   144.070  masque oculaire : 100 % du cadre utile (p95 157)
+   144.330  masque oculaire : 100 % du cadre utile (p95 149)
+   144.602  masque oculaire : 100 % du cadre utile (p95 148)
+   144.868  masque oculaire : 100 % du cadre utile (p95 148)
+   145.138  masque oculaire : 100 % du cadre utile (p95 147)
+   145.399  masque oculaire : 100 % du cadre utile (p95 146)
+   145.668  masque oculaire : 100 % du cadre utile (p95 145)
+  1177.167  liaison : caméra logique 0, module physique 6, analyse 640x480, photo 4080x3060
+  1177.516  réglages appliqués : zoom 1.0 (recadrage), AF/AE auto, EV 0
+  1177.577  masque oculaire : 96 % du cadre utile (p95 255)
+  1177.841  masque oculaire : 74 % du cadre utile (p95 255)
+  1178.116  masque oculaire : 65 % du cadre utile (p95 255)
+  1178.381  masque oculaire : 61 % du cadre utile (p95 255)
+  1178.653  masque oculaire : 60 % du cadre utile (p95 255)
+  1178.917  masque oculaire : 60 % du cadre utile (p95 255)
+  1179.189  masque oculaire : 61 % du cadre utile (p95 255)
+  1179.455  masque oculaire : 62 % du cadre utile (p95 255)
+  1179.720  masque oculaire : 62 % du cadre utile (p95 255)
+  1179.985  masque oculaire : 62 % du cadre utile (p95 255)
+  1180.260  masque oculaire : 62 % du cadre utile (p95 255)
+  1180.522  masque oculaire : 62 % du cadre utile (p95 255)
+  1180.790  masque oculaire : 62 % du cadre utile (p95 255)
+  1181.065  masque oculaire : 62 % du cadre utile (p95 255)
+  1181.321  masque oculaire : 62 % du cadre utile (p95 255)
+  1181.588  masque oculaire : 63 % du cadre utile (p95 255)
+  1181.863  masque oculaire : 63 % du cadre utile (p95 255)
+  1182.125  masque oculaire : 63 % du cadre utile (p95 255)
+  1182.392  masque oculaire : 63 % du cadre utile (p95 255)
+  1182.664  masque oculaire : 63 % du cadre utile (p95 255)
+  1182.927  masque oculaire : 63 % du cadre utile (p95 255)
+  1183.194  masque oculaire : 63 % du cadre utile (p95 255)
+  1183.464  masque oculaire : 63 % du cadre utile (p95 255)
+  1183.726  masque oculaire : 63 % du cadre utile (p95 255)
+  1183.996  masque oculaire : 63 % du cadre utile (p95 255)
+  1184.261  masque oculaire : 63 % du cadre utile (p95 255)
+  1184.527  masque oculaire : 63 % du cadre utile (p95 255)
+  1184.798  masque oculaire : 63 % du cadre utile (p95 255)
+  1185.064  masque oculaire : 63 % du cadre utile (p95 255)
+  1185.327  masque oculaire : 63 % du cadre utile (p95 255)
+  1185.596  masque oculaire : 63 % du cadre utile (p95 255)
+  1185.863  masque oculaire : 63 % du cadre utile (p95 255)
+  1186.127  masque oculaire : 63 % du cadre utile (p95 255)
+  1186.393  masque oculaire : 63 % du cadre utile (p95 255)
+  1186.663  masque oculaire : 63 % du cadre utile (p95 255)
+  1186.932  masque oculaire : 63 % du cadre utile (p95 255)
+  1187.192  masque oculaire : 63 % du cadre utile (p95 255)
+  1187.464  masque oculaire : 63 % du cadre utile (p95 255)
+  1187.731  masque oculaire : 62 % du cadre utile (p95 255)
+  1187.998  masque oculaire : 64 % du cadre utile (p95 255)
+  1188.266  masque oculaire : 70 % du cadre utile (p95 255)
+  1188.527  masque oculaire : 44 % du cadre utile (p95 255)
+  1188.794  masque oculaire : 38 % du cadre utile (p95 255)
+  1189.064  masque oculaire : 36 % du cadre utile (p95 255)
+  1189.323  masque oculaire : 35 % du cadre utile (p95 255)
+  1189.598  masque oculaire : 30 % du cadre utile (p95 255)
+  1189.862  masque oculaire : 23 % du cadre utile (p95 255)
+  1190.130  masque oculaire : 22 % du cadre utile (p95 255)
+  1190.402  masque oculaire : 21 % du cadre utile (p95 255)
+  1190.663  masque oculaire : 21 % du cadre utile (p95 255)
+  1190.933  masque oculaire : 20 % du cadre utile (p95 255)
+  1191.193  masque oculaire : 20 % du cadre utile (p95 255)
+  1191.458  masque oculaire : 20 % du cadre utile (p95 255)
+  1191.733  masque oculaire : 20 % du cadre utile (p95 255)
+  1191.996  masque oculaire : 20 % du cadre utile (p95 255)
+  1192.262  masque oculaire : 20 % du cadre utile (p95 255)
+  1192.524  masque oculaire : 20 % du cadre utile (p95 255)
+  1192.797  masque oculaire : 13 % du cadre utile (p95 255)
+  1193.065  masque oculaire : 58 % du cadre utile (p95 255)
+  1193.325  masque oculaire : 91 % du cadre utile (p95 255)
+  1193.600  masque oculaire : 70 % du cadre utile (p95 255)
+  1193.864  masque oculaire : 48 % du cadre utile (p95 255)
+  1194.126  masque oculaire : 34 % du cadre utile (p95 255)
+  1194.391  masque oculaire : 23 % du cadre utile (p95 255)
+  1194.667  masque oculaire : 22 % du cadre utile (p95 255)
+  1194.928  masque oculaire : 21 % du cadre utile (p95 255)
+  1195.192  masque oculaire : 20 % du cadre utile (p95 255)
+  1195.468  masque oculaire : 20 % du cadre utile (p95 255)
+  1195.729  masque oculaire : 20 % du cadre utile (p95 255)
+  1196.001  masque oculaire : 23 % du cadre utile (p95 255)
+  1196.266  masque oculaire : 26 % du cadre utile (p95 255)
+  1196.533  masque oculaire : 26 % du cadre utile (p95 252)
+  1196.803  masque oculaire : 28 % du cadre utile (p95 221)
+  1197.074  masque oculaire : 32 % du cadre utile (p95 197)
+  1197.333  masque oculaire : 33 % du cadre utile (p95 196)
+  1197.602  masque oculaire : 33 % du cadre utile (p95 198)
+  1197.869  masque oculaire : 33 % du cadre utile (p95 204)
+  1198.135  masque oculaire : 32 % du cadre utile (p95 204)
+  1198.401  masque oculaire : 32 % du cadre utile (p95 204)
+  1198.670  masque oculaire : 31 % du cadre utile (p95 204)
+  1198.936  masque oculaire : 32 % du cadre utile (p95 204)
+  1199.202  masque oculaire : 32 % du cadre utile (p95 204)
+  1199.468  masque oculaire : 31 % du cadre utile (p95 204)
+  1199.730  masque oculaire : 32 % du cadre utile (p95 206)
+  1200.005  masque oculaire : 30 % du cadre utile (p95 204)
+  1200.271  masque oculaire : 27 % du cadre utile (p95 206)
+  1200.537  masque oculaire : 31 % du cadre utile (p95 210)
+  1200.804  masque oculaire : 32 % du cadre utile (p95 206)
+  1201.067  masque oculaire : 37 % du cadre utile (p95 206)
+  1201.335  masque oculaire : 54 % du cadre utile (p95 187)
+  1201.600  masque oculaire : 54 % du cadre utile (p95 181)
+  1201.872  masque oculaire : 54 % du cadre utile (p95 183)
+  1202.134  masque oculaire : 53 % du cadre utile (p95 183)
+  1202.407  masque oculaire : 53 % du cadre utile (p95 185)
+  1202.668  masque oculaire : 60 % du cadre utile (p95 186)
+  1202.940  masque oculaire : 91 % du cadre utile (p95 182)
+  1203.202  masque oculaire : 98 % du cadre utile (p95 178)
+  1203.473  masque oculaire : 98 % du cadre utile (p95 178)
+  1203.733  masque oculaire : 98 % du cadre utile (p95 178)
+  1204.002  masque oculaire : 100 % du cadre utile (p95 182)
+  1204.272  masque oculaire : 100 % du cadre utile (p95 182)
+  1204.538  masque oculaire : 100 % du cadre utile (p95 180)
+  1204.803  masque oculaire : 100 % du cadre utile (p95 179)
+  1205.076  masque oculaire : 100 % du cadre utile (p95 180)
+  1205.335  masque oculaire : 100 % du cadre utile (p95 180)
+  1205.608  masque oculaire : 100 % du cadre utile (p95 180)
+  1205.872  masque oculaire : 100 % du cadre utile (p95 181)
+  1206.137  masque oculaire : 100 % du cadre utile (p95 181)
+  1206.406  masque oculaire : 100 % du cadre utile (p95 181)
+  1206.671  masque oculaire : 100 % du cadre utile (p95 181)
+  1206.935  masque oculaire : 100 % du cadre utile (p95 181)
+  1207.207  masque oculaire : 100 % du cadre utile (p95 181)
+  1207.473  masque oculaire : 100 % du cadre utile (p95 181)
+  1207.739  masque oculaire : 100 % du cadre utile (p95 180)
+  1208.007  masque oculaire : 100 % du cadre utile (p95 180)
+  1208.273  masque oculaire : 100 % du cadre utile (p95 181)
+  1208.538  masque oculaire : 100 % du cadre utile (p95 180)
+  1208.805  masque oculaire : 100 % du cadre utile (p95 180)
+  1209.073  masque oculaire : 100 % du cadre utile (p95 180)
+  1209.342  masque oculaire : 100 % du cadre utile (p95 180)
+  1209.607  masque oculaire : 100 % du cadre utile (p95 180)
+  1209.874  masque oculaire : 100 % du cadre utile (p95 180)
+  1210.141  masque oculaire : 100 % du cadre utile (p95 180)
+  1210.404  masque oculaire : 100 % du cadre utile (p95 180)
+  1210.673  masque oculaire : 100 % du cadre utile (p95 180)
+  1210.937  masque oculaire : 100 % du cadre utile (p95 180)
+[... 1835 lignes omises ...]
+  1601.621  photo 026_0004 à -191,-1263 (457 ko, 134 ms)
+  1601.706  t0015376 suivi ok score 0.99 pos -251,-1613 net 67 (10 ms) carte 4 photos + 300 positions
+  1601.880  t0015550 suivi ok score 0.98 pos -283,-1833 net 66 (10 ms) carte 4 photos + 300 positions
+  1602.053  t0015723 suivi ok score 0.99 pos -298,-1932 net 64 (10 ms) carte 4 photos + 300 positions
+  1602.180  envoyé lame_20261129_123525_eeq2026_0004.jpg (457 ko)
+  1602.219  t0015890 suivi ok score 0.99 pos -311,-2061 net 63 (10 ms) carte 4 photos + 300 positions
+  1602.321  photo 026_0005 à -311,-2043 (456 ko, 136 ms)
+  1602.401  t0016071 suivi ok score 0.99 pos -323,-2139 net 69 (11 ms) carte 5 photos + 300 positions
+  1602.562  t0016232 suivi ok score 0.98 pos -323,-2171 net 69 (10 ms) carte 5 photos + 300 positions
+  1602.734  t0016404 suivi ok score 0.99 pos -346,-2303 net 61 (10 ms) carte 5 photos + 300 positions
+  1602.788  photo 026_0006 à -335,-2225 (454 ko, 137 ms)
+  1602.813  envoyé lame_20261129_123525_eeq2026_0005.jpg (456 ko)
+  1602.909  t0016579 suivi ok score 0.97 pos -359,-2415 net 65 (10 ms) carte 6 photos + 300 positions
+  1603.003  photo 026_0007 à -358,-2382 (455 ko, 144 ms)
+  1603.061  t0016732 suivi ok score 0.99 pos -370,-2462 net 65 (11 ms) carte 7 photos + 300 positions
+  1603.234  t0016904 suivi ok score 0.99 pos -370,-2494 net 62 (11 ms) carte 7 photos + 300 positions
+  1603.401  t0017072 suivi ok score 0.99 pos -381,-2541 net 62 (11 ms) carte 7 photos + 300 positions
+  1603.538  photo 026_0008 à -381,-2541 (451 ko, 136 ms)
+  1603.561  t0017231 suivi ok score 1.00 pos -394,-2620 net 63 (10 ms) carte 8 photos + 300 positions
+  1603.596  envoyé lame_20261129_123525_eeq2026_0006.jpg (454 ko)
+  1603.735  t0017405 suivi ok score 1.00 pos -394,-2637 net 64 (11 ms) carte 8 photos + 300 positions
+  1603.898  t0017568 suivi ok score 1.00 pos -394,-2637 net 68 (10 ms) carte 8 photos + 300 positions
+  1604.078  t0017749 suivi ok score 1.00 pos -394,-2637 net 69 (11 ms) carte 8 photos + 300 positions
+  1604.081  envoyé lame_20261129_123525_eeq2026_0007.jpg (455 ko)
+  1604.244  t0017914 suivi ok score 1.00 pos -394,-2653 net 66 (10 ms) carte 8 photos + 300 positions
+  1604.408  t0018079 suivi ok score 1.00 pos -394,-2653 net 66 (11 ms) carte 8 photos + 300 positions
+  1604.574  t0018244 suivi ok score 1.00 pos -394,-2653 net 69 (11 ms) carte 8 photos + 300 positions
+  1604.744  t0018414 suivi ok score 1.00 pos -394,-2653 net 76 (10 ms) carte 8 photos + 300 positions
+  1604.802  reprise de mise au point au même endroit : netteté 82 contre 62 (reprise 1)
+  1604.907  t0018577 suivi ok score 1.00 pos -394,-2653 net 89 (11 ms) carte 8 photos + 300 positions
+  1604.951  photo 026_0009 à -394,-2653 (463 ko, 149 ms)
+  1605.056  t0018726 suivi ok score 1.00 pos -394,-2653 net 93 (10 ms) carte 9 photos + 300 positions
+  1605.230  t0018901 suivi ok score 1.00 pos -394,-2653 net 98 (11 ms) carte 9 photos + 300 positions
+  1605.396  t0019066 suivi ok score 1.00 pos -386,-2638 net 100 (11 ms) carte 9 photos + 300 positions
+  1605.464  envoyé lame_20261129_123525_eeq2026_0008.jpg (451 ko)
+  1605.569  t0019240 suivi ok score 0.97 pos -382,-2591 net 101 (11 ms) carte 9 photos + 300 positions
+  1605.748  t0019419 suivi ok score 0.97 pos -326,-2260 net 90 (11 ms) carte 9 photos + 300 positions
+  1605.910  t0019580 suivi ok score 0.99 pos -312,-2176 net 100 (10 ms) carte 9 photos + 300 positions
+  1605.946  envoyé lame_20261129_123525_eeq2026_0009.jpg (463 ko)
+  1606.071  t0019742 suivi ok score 0.99 pos -311,-2160 net 103 (11 ms) carte 9 photos + 300 positions
+  1606.246  t0019917 suivi ok score 0.98 pos -300,-2064 net 96 (11 ms) carte 9 photos + 300 positions
+  1606.265  photo 026_0010 à -311,-2146 (480 ko, 144 ms)
+  1606.411  t0020082 suivi ok score 0.97 pos -299,-2005 net 102 (11 ms) carte 10 photos + 300 positions
+  1606.571  photo 026_0011 à -290,-1986 (479 ko, 142 ms)
+  1606.597  t0020267 suivi ok score 0.98 pos -276,-1868 net 93 (10 ms) carte 11 photos + 300 positions
+  1606.756  t0020426 suivi ok score 0.98 pos -191,-1312 net 43 (10 ms) carte 11 photos + 300 positions
+  1606.811  envoyé lame_20261129_123525_eeq2026_0010.jpg (480 ko)
+  1606.929  t0020599 suivi ok score 0.99 pos -132,-896 net 97 (10 ms) carte 11 photos + 300 positions
+  1607.109  t0020779 suivi ok score 1.00 pos -131,-896 net 107 (11 ms) carte 11 photos + 300 positions
+  1607.272  t0020942 suivi ok score 1.00 pos -131,-880 net 103 (10 ms) carte 11 photos + 300 positions
+  1607.382  photo 026_0012 à -131,-880 (490 ko, 142 ms)
+  1607.435  t0021105 suivi ok score 0.99 pos -121,-816 net 98 (11 ms) carte 12 photos + 300 positions
+  1607.604  t0021275 suivi ok score 0.96 pos -96,-609 net 86 (11 ms) carte 12 photos + 300 positions
+  1607.650  photo 026_0013 à -108,-720 (476 ko, 122 ms)
+  1607.767  t0021437 suivi ok score 0.99 pos -72,-386 net 95 (10 ms) carte 13 photos + 300 positions
+  1607.874  envoyé lame_20261129_123525_eeq2026_0011.jpg (479 ko)
+  1607.938  t0021608 suivi ok score 0.96 pos -24,-112 net 80 (11 ms) carte 13 photos + 300 positions
+  1608.100  t0021771 suivi ok score 1.00 pos -12,-48 net 97 (11 ms) carte 13 photos + 300 positions
+  1608.280  t0021950 suivi ok score 1.00 pos -12,-32 net 102 (10 ms) carte 13 photos + 300 positions
+  1608.446  photo 026_0014 à -12,-32 (494 ko, 136 ms)
+  1608.452  t0022122 suivi ok score 1.00 pos -12,-32 net 104 (10 ms) carte 14 photos + 300 positions
+  1608.587  envoyé lame_20261129_123525_eeq2026_0012.jpg (490 ko)
+  1608.632  t0022303 suivi ok score 1.00 pos -12,-16 net 101 (11 ms) carte 14 photos + 300 positions
+  1608.799  t0022469 suivi ok score 1.00 pos 0,0 net 102 (10 ms) carte 14 photos + 300 positions
+  1608.969  t0022640 suivi ok score 1.00 pos 0,0 net 102 (11 ms) carte 14 photos + 300 positions
+  1609.143  t0022813 suivi ok score 1.00 pos 0,0 net 102 (11 ms) carte 14 photos + 300 positions
+  1609.305  t0022975 suivi ok score 1.00 pos 0,0 net 102 (11 ms) carte 14 photos + 300 positions
+  1609.478  t0023148 suivi ok score 1.00 pos 0,16 net 104 (11 ms) carte 14 photos + 300 positions
+  1609.638  t0023308 suivi ok score 1.00 pos 0,16 net 103 (10 ms) carte 14 photos + 300 positions
+  1609.810  t0023480 suivi ok score 0.97 pos 0,78 net 97 (10 ms) carte 14 photos + 300 positions
+  1609.994  t0023664 suivi ok score 0.96 pos 12,163 net 96 (11 ms) carte 14 photos + 300 positions
+  1610.046  photo 026_0015 à 12,129 (492 ko, 138 ms)
+  1610.149  t0023819 suivi ok score 0.98 pos 48,431 net 91 (10 ms) carte 15 photos + 300 positions
+  1610.326  t0023996 suivi ok score 1.00 pos 60,463 net 102 (10 ms) carte 15 photos + 300 positions
+  1610.480  t0024150 suivi ok score 1.00 pos 60,479 net 100 (10 ms) carte 15 photos + 300 positions
+  1610.610  photo 026_0016 à 60,479 (496 ko, 145 ms)
+  1610.662  t0024333 suivi ok score 0.99 pos 60,510 net 103 (11 ms) carte 16 photos + 300 positions
+  1610.830  t0024500 suivi ok score 1.00 pos 60,526 net 98 (11 ms) carte 16 photos + 300 positions
+  1611.000  t0024670 suivi ok score 1.00 pos 63,526 net 99 (11 ms) carte 16 photos + 300 positions
+  1611.119  envoyé lame_20261129_123525_eeq2026_0013.jpg (476 ko)
+  1611.175  t0024845 suivi ok score 1.00 pos 72,526 net 100 (10 ms) carte 16 photos + 300 positions
+  1611.339  t0025009 suivi ok score 1.00 pos 72,526 net 101 (10 ms) carte 16 photos + 300 positions
+  1611.515  t0025185 suivi ok score 1.00 pos 72,526 net 103 (10 ms) carte 16 photos + 300 positions
+  1611.626  envoyé lame_20261129_123525_eeq2026_0014.jpg (494 ko)
+  1611.677  t0025347 suivi ok score 1.00 pos 72,542 net 100 (10 ms) carte 16 photos + 300 positions
+  1611.838  t0025508 suivi ok score 0.99 pos 72,601 net 98 (10 ms) carte 16 photos + 300 positions
+  1612.009  t0025679 suivi ok score 0.98 pos 84,637 net 99 (10 ms) carte 16 photos + 300 positions
+  1612.124  photo 026_0017 à 84,636 (496 ko, 136 ms)
+  1612.185  t0025855 suivi ok score 1.00 pos 84,684 net 99 (10 ms) carte 17 photos + 300 positions
+  1612.277  envoyé lame_20261129_123525_eeq2026_0015.jpg (492 ko)
+  1612.353  t0026023 suivi ok score 0.98 pos 96,732 net 96 (10 ms) carte 17 photos + 300 positions
+  1612.531  t0026201 suivi ok score 0.99 pos 108,829 net 97 (10 ms) carte 17 photos + 300 positions
+  1612.625  photo 026_0018 à 107,797 (479 ko, 141 ms)
+  1612.678  t0026348 suivi ok score 0.99 pos 155,1194 net 86 (10 ms) carte 18 photos + 300 positions
+  1612.854  t0026524 suivi ok score 0.97 pos 178,1324 net 89 (11 ms) carte 18 photos + 300 positions
+  1613.024  t0026694 suivi ok score 0.98 pos 179,1371 net 101 (10 ms) carte 18 photos + 300 positions
+  1613.104  envoyé lame_20261129_123525_eeq2026_0016.jpg (496 ko)
+  1613.196  t0026866 suivi ok score 0.99 pos 191,1402 net 103 (12 ms) carte 18 photos + 300 positions
+  1613.357  photo 026_0019 à 191,1402 (501 ko, 149 ms)
+  1613.364  t0027034 suivi ok score 0.98 pos 202,1477 net 94 (10 ms) carte 19 photos + 300 positions
+  1613.534  t0027204 suivi ok score 0.98 pos 203,1540 net 99 (10 ms) carte 19 photos + 300 positions
+  1613.658  envoyé lame_20261129_123525_eeq2026_0017.jpg (496 ko)
+  1613.715  t0027385 suivi ok score 0.96 pos 226,1638 net 96 (11 ms) carte 19 photos + 300 positions
+  1613.724  photo 026_0020 à 215,1560 (498 ko, 146 ms)
+  1613.886  t0027556 suivi ok score 0.97 pos 227,1684 net 99 (10 ms) carte 20 photos + 300 positions
+  1614.069  t0027739 suivi ok score 0.98 pos 239,1753 net 102 (10 ms) carte 20 photos + 300 positions
+  1614.072  photo 026_0021 à 238,1717 (501 ko, 123 ms)
+  1614.124  envoyé lame_20261129_123525_eeq2026_0018.jpg (479 ko)
+  1614.230  t0027901 suivi ok score 1.00 pos 250,1786 net 100 (11 ms) carte 21 photos + 300 positions
+  1614.400  t0028070 suivi ok score 1.00 pos 250,1786 net 101 (10 ms) carte 21 photos + 300 positions
+  1614.573  t0028243 suivi ok score 1.00 pos 250,1802 net 100 (10 ms) carte 21 photos + 300 positions
+  1614.746  t0028416 suivi ok score 0.98 pos 250,1829 net 101 (10 ms) carte 21 photos + 300 positions
+  1614.903  t0028573 suivi ok score 0.99 pos 262,1866 net 101 (11 ms) carte 21 photos + 300 positions
+  1615.077  t0028747 suivi ok score 0.96 pos 262,1911 net 101 (10 ms) carte 21 photos + 300 positions
+  1615.090  photo 026_0022 à 262,1877 (499 ko, 144 ms)
+  1615.255  t0028925 suivi ok score 0.98 pos 274,2007 net 93 (10 ms) carte 22 photos + 300 positions
+  1615.420  photo 026_0023 à 285,2039 (485 ko, 136 ms)
+  1615.429  t0029099 suivi ok score 0.96 pos 298,2183 net 100 (10 ms) carte 23 photos + 300 positions
+  1615.597  t0029267 suivi ok score 0.97 pos 358,2613 net 90 (10 ms) carte 23 photos + 300 positions
+  1615.770  t0029441 suivi ok score 0.99 pos 370,2692 net 106 (10 ms) carte 23 photos + 300 positions
+  1615.881  envoyé lame_20261129_123525_eeq2026_0019.jpg (501 ko)
+  1615.942  t0029612 suivi ok score 1.00 pos 370,2709 net 103 (10 ms) carte 23 photos + 300 positions
+  1616.100  t0029770 suivi ok score 1.00 pos 378,2736 net 104 (10 ms) carte 23 photos + 300 positions
+  1616.105  photo 026_0024 à 370,2709 (493 ko, 149 ms)
+  1616.274  t0029945 suivi ok score 1.00 pos 378,2736 net 99 (11 ms) carte 24 photos + 300 positions
+  1616.390  envoyé lame_20261129_123525_eeq2026_0020.jpg (498 ko)
+  1616.432  t0030102 suivi ok score 1.00 pos 378,2736 net 94 (10 ms) carte 24 photos + 300 positions
+  1616.617  t0030287 suivi ok score 1.00 pos 378,2736 net 95 (11 ms) carte 24 photos + 300 positions
+  1616.774  t0030444 suivi ok score 1.00 pos 378,2752 net 98 (10 ms) carte 24 photos + 300 positions
+  1616.883  envoyé lame_20261129_123525_eeq2026_0021.jpg (501 ko)
+  1616.949  t0030620 suivi ok score 1.00 pos 378,2768 net 83 (11 ms) carte 24 photos + 300 positions
+  1617.111  t0030781 suivi ok score 1.00 pos 378,2768 net 86 (10 ms) carte 24 photos + 300 positions
+  1617.277  t0030947 suivi ok score 1.00 pos 378,2768 net 91 (11 ms) carte 24 photos + 300 positions
+  1617.390  envoyé lame_20261129_123525_eeq2026_0022.jpg (499 ko)
+  1617.452  t0031123 suivi ok score 1.00 pos 378,2752 net 94 (11 ms) carte 24 photos + 300 positions
+  1617.614  t0031284 suivi ok score 1.00 pos 378,2767 net 86 (10 ms) carte 24 photos + 300 positions
+  1617.777  t0031447 suivi ok score 0.99 pos 378,2768 net 90 (11 ms) carte 24 photos + 300 positions
+  1617.941  t0031611 suivi ok score 1.00 pos 378,2768 net 99 (10 ms) carte 24 photos + 300 positions
+  1618.108  t0031778 suivi ok score 1.00 pos 378,2768 net 95 (11 ms) carte 24 photos + 300 positions
+  1618.283  t0031954 suivi ok score 1.00 pos 378,2768 net 101 (11 ms) carte 24 photos + 300 positions
+  1618.442  t0032112 suivi ok score 1.00 pos 390,2768 net 105 (10 ms) carte 24 photos + 300 positions
+  1618.613  t0032283 suivi ok score 1.00 pos 390,2768 net 104 (10 ms) carte 24 photos + 300 positions
+  1618.781  t0032451 suivi ok score 1.00 pos 390,2784 net 99 (12 ms) carte 24 photos + 300 positions
+  1618.946  t0032617 suivi ok score 1.00 pos 390,2784 net 99 (11 ms) carte 24 photos + 300 positions
+  1619.110  t0032780 suivi ok score 1.00 pos 390,2784 net 100 (11 ms) carte 24 photos + 300 positions
+  1619.280  t0032950 suivi ok score 1.00 pos 390,2784 net 100 (11 ms) carte 24 photos + 300 positions
+  1619.445  t0033116 suivi ok score 1.00 pos 390,2784 net 100 (11 ms) carte 24 photos + 300 positions
+  1619.615  t0033286 suivi ok score 1.00 pos 390,2800 net 102 (11 ms) carte 24 photos + 300 positions
+  1619.777  t0033447 suivi ok score 1.00 pos 390,2800 net 103 (11 ms) carte 24 photos + 300 positions
+  1619.946  t0033617 suivi ok score 1.00 pos 390,2800 net 103 (11 ms) carte 24 photos + 300 positions
+  1620.108  t0033779 suivi ok score 1.00 pos 390,2800 net 103 (11 ms) carte 24 photos + 300 positions
+  1620.282  t0033953 suivi ok score 1.00 pos 390,2800 net 105 (11 ms) carte 24 photos + 300 positions
+  1620.443  t0034114 suivi ok score 1.00 pos 390,2800 net 106 (11 ms) carte 24 photos + 300 positions
+  1620.622  t0034292 suivi ok score 1.00 pos 390,2800 net 106 (11 ms) carte 24 photos + 300 positions
+  1620.780  t0034450 suivi ok score 1.00 pos 390,2800 net 107 (10 ms) carte 24 photos + 300 positions
+  1620.944  t0034614 suivi ok score 1.00 pos 390,2800 net 107 (10 ms) carte 24 photos + 300 positions
+  1621.113  t0034783 suivi ok score 1.00 pos 390,2800 net 107 (10 ms) carte 24 photos + 300 positions
+  1621.272  t0034942 suivi ok score 1.00 pos 390,2800 net 108 (10 ms) carte 24 photos + 300 positions
+  1621.454  t0035124 suivi ok score 0.98 pos 370,2816 net 103 (11 ms) carte 24 photos + 300 positions
+  1621.606  t0035276 suivi ok score 0.98 pos 227,2832 net 99 (10 ms) carte 24 photos + 300 positions
+  1621.780  t0035450 suivi ok score 0.98 pos 140,2848 net 100 (10 ms) carte 24 photos + 300 positions
+  1621.945  t0035616 suivi ok score 0.99 pos 103,2848 net 98 (12 ms) carte 24 photos + 300 positions
+  1622.103  t0035774 suivi ok score 1.00 pos 80,2848 net 97 (11 ms) carte 24 photos + 300 positions
+  1622.129  photo 026_0025 à 92,2848 (495 ko, 141 ms)
+  1622.265  t0035935 suivi ok score 1.00 pos 57,2848 net 100 (10 ms) carte 25 photos + 300 positions
+  1622.441  t0036112 suivi ok score 1.00 pos 56,2848 net 97 (11 ms) carte 25 photos + 300 positions
+  1622.613  t0036283 suivi ok score 1.00 pos 44,2848 net 105 (10 ms) carte 25 photos + 300 positions
+  1622.741  envoyé lame_20261129_123525_eeq2026_0023.jpg (485 ko)
+  1622.781  t0036451 suivi ok score 1.00 pos 44,2848 net 106 (10 ms) carte 25 photos + 300 positions
+  1622.947  t0036617 suivi ok score 1.00 pos 44,2848 net 101 (10 ms) carte 25 photos + 300 positions
+  1623.108  t0036779 suivi ok score 1.00 pos 44,2864 net 98 (11 ms) carte 25 photos + 300 positions
+  1623.281  t0036951 suivi ok score 0.95 pos 55,2948 net 87 (10 ms) carte 25 photos + 300 positions
+  1623.446  t0037116 suivi ok score 0.97 pos 79,3131 net 84 (10 ms) carte 25 photos + 300 positions
+  1623.600  envoyé lame_20261129_123525_eeq2026_0024.jpg (493 ko)
+  1623.620  t0037290 suivi ok score 0.97 pos 136,3517 net 82 (10 ms) carte 25 photos + 300 positions
+  1623.774  t0037445 suivi ok score 0.98 pos 151,3646 net 96 (10 ms) carte 25 photos + 300 positions
+  1623.943  t0037613 suivi ok score 0.98 pos 174,3772 net 98 (11 ms) carte 25 photos + 300 positions
+  1624.124  t0037794 suivi ok score 0.99 pos 185,3852 net 101 (10 ms) carte 25 photos + 300 positions
+  1624.160  photo 026_0026 à 175,3821 (482 ko, 148 ms)
+  1624.245  envoyé lame_20261129_123525_eeq2026_0025.jpg (495 ko)
+  1624.284  t0037954 suivi ok score 1.00 pos 184,3884 net 101 (10 ms) carte 26 photos + 300 positions
+  1624.461  t0038132 suivi ok score 1.00 pos 194,3898 net 95 (11 ms) carte 26 photos + 300 positions
+  1624.628  t0038298 suivi ok score 0.98 pos 196,3969 net 93 (11 ms) carte 26 photos + 300 positions
+  1624.794  t0038464 suivi ok score 0.97 pos 243,4282 net 83 (10 ms) carte 26 photos + 300 positions
+  1624.964  t0038633 suivi ok score 0.97 pos 267,4427 net 91 (10 ms) carte 26 photos + 300 positions
+  1625.125  t0038796 suivi ok score 0.97 pos 279,4518 net 99 (10 ms) carte 26 photos + 300 positions
+  1625.301  t0038971 suivi ok score 0.99 pos 291,4604 net 96 (10 ms) carte 26 photos + 300 positions
+  1625.326  photo 026_0027 à 279,4553 (477 ko, 136 ms)
+  1625.467  t0039138 suivi ok score 0.97 pos 291,4681 net 93 (11 ms) carte 27 photos + 300 positions
+  1625.666  t0039336 suivi ok score 0.97 pos 303,4732 net 95 (11 ms) carte 27 photos + 300 positions
+  1625.693  photo 026_0028 à 303,4712 (474 ko, 147 ms)
+  1625.813  t0039483 suivi ok score 0.97 pos 315,4778 net 96 (10 ms) carte 28 photos + 300 positions
+  1625.910  envoyé lame_20261129_123525_eeq2026_0026.jpg (482 ko)
+  1625.991  t0039661 suivi ok score 0.98 pos 315,4828 net 98 (11 ms) carte 28 photos + 300 positions
+  1626.171  t0039841 suivi ok score 0.97 pos 327,4908 net 97 (10 ms) carte 28 photos + 300 positions
+  1626.209  photo 026_0029 à 327,4876 (473 ko, 123 ms)
+  1626.347  t0040017 suivi ok score 0.98 pos 351,5099 net 84 (10 ms) carte 29 photos + 300 positions
+  1626.502  t0040172 suivi ok score 0.99 pos 363,5162 net 99 (10 ms) carte 29 photos + 300 positions
+  1626.590  envoyé lame_20261129_123525_eeq2026_0027.jpg (477 ko)
+  1626.682  t0040352 suivi ok score 1.00 pos 374,5193 net 106 (10 ms) carte 29 photos + 300 positions
+  1626.823  photo 026_0030 à 374,5194 (483 ko, 129 ms)
+  1626.844  t0040514 suivi ok score 1.00 pos 375,5194 net 107 (10 ms) carte 30 photos + 300 positions
+  1627.026  t0040697 suivi ok score 1.00 pos 375,5198 net 104 (11 ms) carte 30 photos + 300 positions
+  1627.187  t0040857 suivi ok score 1.00 pos 375,5210 net 101 (11 ms) carte 30 photos + 300 positions
+  1627.354  t0041024 suivi ok score 1.00 pos 375,5210 net 99 (10 ms) carte 30 photos + 300 positions
+  1627.363  envoyé lame_20261129_123525_eeq2026_0028.jpg (474 ko)
+  1627.528  t0041199 suivi ok score 0.95 pos 386,5242 net 99 (11 ms) carte 30 photos + 300 positions
+  1627.706  t0041376 suivi ok score 0.98 pos 398,5385 net 86 (11 ms) carte 30 photos + 300 positions
+  1627.853  envoyé lame_20261129_123525_eeq2026_0029.jpg (473 ko)
+  1627.865  t0041535 suivi ok score 0.96 pos 458,5736 net 65 (10 ms) carte 30 photos + 300 positions
+  1628.032  t0041703 suivi ok score 0.99 pos 554,6448 net 100 (10 ms) carte 30 photos + 300 positions
+  1628.199  t0041869 suivi ok score 0.99 pos 551,6452 net 91 (11 ms) carte 30 photos + 300 positions
+  1628.333  envoyé lame_20261129_123525_eeq2026_0030.jpg (483 ko)
+  1628.361  t0042032 suivi ok score 1.00 pos 551,6452 net 78 (11 ms) carte 30 photos + 300 positions
+  1628.506  photo 026_0031 à 551,6452 (452 ko, 117 ms)
+  1628.526  t0042196 suivi ok score 0.99 pos 323,6484 net 69 (10 ms) carte 31 photos + 300 positions
+  1628.679  t0042349 suivi ok score 0.96 pos -139,6559 net 51 (10 ms) carte 31 photos + 300 positions
+  1628.862  t0042532 suivi ok score 1.00 pos -250,6564 net 76 (9 ms) carte 31 photos + 300 positions
+  1629.015  envoyé lame_20261129_123525_eeq2026_0031.jpg (452 ko)
+  1629.021  t0042692 suivi ok score 1.00 pos -250,6564 net 93 (10 ms) carte 31 photos + 300 positions
+  1629.201  t0042871 suivi ok score 1.00 pos -250,6564 net 90 (10 ms) carte 31 photos + 300 positions
+  1629.203  photo 026_0032 à -250,6564 (460 ko, 133 ms)
+  1629.367  t0043037 suivi ok score 1.00 pos -250,6564 net 89 (11 ms) carte 32 photos + 300 positions
+  1629.530  t0043201 suivi ok score 1.00 pos -250,6564 net 78 (11 ms) carte 32 photos + 300 positions
+  1629.711  t0043381 suivi ok score 0.99 pos -250,6627 net 70 (10 ms) carte 32 photos + 300 positions
+  1629.879  t0043550 suivi ok score 0.99 pos -226,6785 net 65 (11 ms) carte 32 photos + 300 positions
+  1630.048  t0043718 suivi ok score 0.99 pos -206,6894 net 63 (10 ms) carte 32 photos + 300 positions
+  1630.139  envoyé lame_20261129_123525_eeq2026_0032.jpg (460 ko)
+  1630.216  t0043886 suivi ok score 1.00 pos -202,6925 net 68 (10 ms) carte 32 photos + 300 positions
+  1630.268  photo 026_0033 à -202,6909 (453 ko, 133 ms)
+  1630.364  t0044034 suivi ok score 1.00 pos -202,6944 net 67 (10 ms) carte 33 photos + 300 positions
+  1630.535  t0044205 suivi ok score 1.00 pos -202,6945 net 69 (10 ms) carte 33 photos + 300 positions
+  1630.711  t0044381 suivi ok score 0.98 pos -190,6975 net 78 (11 ms) carte 33 photos + 300 positions
+  1630.735  envoyé lame_20261129_123525_eeq2026_0033.jpg (453 ko)
+  1630.876  t0044547 suivi ok score 1.00 pos -190,6992 net 64 (11 ms) carte 33 photos + 300 positions
+  1631.048  t0044719 suivi ok score 1.00 pos -190,6992 net 74 (11 ms) carte 33 photos + 300 positions
+  1631.220  t0044890 suivi ok score 1.00 pos -190,7008 net 67 (10 ms) carte 33 photos + 300 positions
+  1631.380  t0045050 suivi ok score 1.00 pos -190,7004 net 72 (10 ms) carte 33 photos + 300 positions
+  1631.547  t0045217 suivi ok score 1.00 pos -190,6992 net 83 (10 ms) carte 33 photos + 300 positions
+  1631.714  t0045384 suivi ok score 1.00 pos -190,6992 net 86 (10 ms) carte 33 photos + 300 positions
+  1631.814  reprise de mise au point au même endroit : netteté 88 contre 68 (reprise 1)
+  1631.902  t0045572 suivi ok score 1.00 pos -190,6992 net 85 (10 ms) carte 33 photos + 300 positions
+  1631.949  photo 026_0034 à -190,6992 (459 ko, 135 ms)
+  1632.051  t0045721 suivi ok score 1.00 pos -190,6992 net 86 (11 ms) carte 34 photos + 300 positions
+  1632.224  t0045894 suivi ok score 1.00 pos -190,6992 net 87 (10 ms) carte 34 photos + 300 positions
+  1632.395  t0046066 suivi ok score 1.00 pos -190,6992 net 81 (11 ms) carte 34 photos + 300 positions
+  1632.483  envoyé lame_20261129_123525_eeq2026_0034.jpg (459 ko)
+  1632.564  t0046233 suivi ok score 1.00 pos -190,6992 net 76 (10 ms) carte 34 photos + 300 positions
+  1632.728  t0046399 suivi ok score 1.00 pos -190,7008 net 81 (11 ms) carte 34 photos + 300 positions
+  1632.897  t0046567 suivi ok score 0.97 pos -179,7088 net 66 (10 ms) carte 34 photos + 300 positions
+  1633.064  t0046734 suivi ok score 0.97 pos -98,7628 net 64 (10 ms) carte 34 photos + 300 positions
+  1633.237  t0046907 suivi ok score 1.00 pos -71,7821 net 76 (10 ms) carte 34 photos + 300 positions
+  1633.404  t0047074 suivi ok score 0.99 pos -71,7821 net 82 (9 ms) carte 34 photos + 300 positions
+  1633.561  t0047232 suivi ok score 1.00 pos -71,7821 net 83 (10 ms) carte 34 photos + 300 positions
+  1633.647  photo 026_0035 à -71,7821 (468 ko, 141 ms)
+  1633.731  t0047402 suivi ok score 0.98 pos -63,7848 net 100 (11 ms) carte 35 photos + 300 positions
+  1633.890  t0047560 suivi ok score 1.00 pos -59,7869 net 96 (10 ms) carte 35 photos + 300 positions
+  1634.059  t0047730 suivi ok score 1.00 pos -59,7885 net 88 (11 ms) carte 35 photos + 300 positions
+  1634.233  t0047903 suivi ok score 1.00 pos -59,7900 net 90 (10 ms) carte 35 photos + 300 positions
+  1634.252  envoyé lame_20261129_123525_eeq2026_0035.jpg (468 ko)
+  1634.395  t0048065 suivi ok score 0.99 pos -59,7915 net 93 (10 ms) carte 35 photos + 300 positions
+  1634.568  t0048238 suivi ok score 0.97 pos -47,7984 net 90 (10 ms) carte 35 photos + 300 positions
+  1634.712  photo 026_0036 à -47,7984 (469 ko, 144 ms)
+  1634.733  t0048403 suivi ok score 0.97 pos -35,8072 net 90 (11 ms) carte 36 photos + 300 positions
+  1634.912  t0048582 suivi ok score 0.99 pos -12,8232 net 89 (10 ms) carte 36 photos + 300 positions
+  1635.078  t0048749 suivi ok score 0.96 pos 1,8345 net 90 (10 ms) carte 36 photos + 300 positions
+  1635.269  t0048939 suivi ok score 1.00 pos 1,8375 net 96 (10 ms) carte 36 photos + 300 positions
+  1635.313  photo 026_0037 à 1,8359 (476 ko, 131 ms)
+  1635.420  t0049090 suivi ok score 1.00 pos 1,8370 net 82 (10 ms) carte 37 photos + 300 positions
+  1635.506  envoyé lame_20261129_123525_eeq2026_0036.jpg (469 ko)
+  1635.597  t0049267 suivi ok score 1.00 pos 1,8371 net 82 (11 ms) carte 37 photos + 300 positions
+  1635.768  t0049438 suivi ok score 0.98 pos 13,8370 net 82 (11 ms) carte 37 photos + 300 positions
+  1635.927  t0049597 suivi ok score 0.98 pos 165,8355 net 68 (10 ms) carte 37 photos + 300 positions
+  1636.099  t0049770 suivi ok score 0.98 pos 458,8319 net 71 (10 ms) carte 37 photos + 300 positions
+  1636.271  t0049941 suivi ok score 1.00 pos 479,8307 net 69 (10 ms) carte 37 photos + 300 positions
+  1636.436  t0050107 suivi ok score 1.00 pos 479,8307 net 72 (10 ms) carte 37 photos + 300 positions
+  1636.608  t0050278 suivi ok score 0.99 pos 597,8292 net 66 (10 ms) carte 37 photos + 300 positions
+  1636.611  photo 026_0038 à 487,8307 (461 ko, 146 ms)
+  1636.771  t0050441 suivi ok score 0.99 pos 776,8264 net 72 (10 ms) carte 38 photos + 300 positions
+  1636.944  t0050615 suivi ok score 0.99 pos 847,8259 net 68 (11 ms) carte 38 photos + 300 positions
+  1637.104  t0050774 suivi ok score 0.99 pos 944,8243 net 62 (10 ms) carte 38 photos + 300 positions
+  1637.195  photo 026_0039 à 909,8244 (460 ko, 140 ms)
+  1637.204  envoyé lame_20261129_123525_eeq2026_0037.jpg (476 ko)
+  1637.273  t0050943 suivi ok score 0.99 pos 1124,8212 net 63 (10 ms) carte 39 photos + 300 positions
+  1637.452  t0051123 suivi ok score 0.98 pos 1386,8180 net 58 (10 ms) carte 39 photos + 300 positions
+  1637.607  t0051278 suivi ok score 1.00 pos 1422,8180 net 62 (10 ms) carte 39 photos + 300 positions
+  1637.694  envoyé lame_20261129_123525_eeq2026_0038.jpg (461 ko)
+  1637.780  t0051450 suivi ok score 1.00 pos 1443,8180 net 60 (10 ms) carte 39 photos + 300 positions
+  1637.934  t0051605 suivi ok score 1.00 pos 1458,8180 net 62 (11 ms) carte 39 photos + 300 positions
+  1637.944  photo 026_0040 à 1445,8180 (463 ko, 138 ms)
+  1638.108  t0051778 suivi ok score 1.00 pos 1458,8180 net 59 (10 ms) carte 40 photos + 300 positions
+  1638.275  t0051945 suivi ok score 1.00 pos 1470,8180 net 54 (10 ms) carte 40 photos + 300 positions
+  1638.446  t0052116 suivi ok score 0.99 pos 1493,8180 net 54 (10 ms) carte 40 photos + 300 positions
+  1638.611  t0052281 suivi ok score 0.99 pos 1529,8180 net 52 (10 ms) carte 40 photos + 300 positions
+  1638.778  t0052448 suivi ok score 1.00 pos 1554,8164 net 49 (10 ms) carte 40 photos + 300 positions
+  1638.799  envoyé lame_20261129_123525_eeq2026_0039.jpg (460 ko)
+  1638.811  photo floue (netteté 48 contre 104 de référence)
+  1638.940  photo 026_0041 à 1564,8164 (458 ko, 129 ms)
+  1638.947  t0052617 suivi ok score 1.00 pos 1577,8164 net 51 (10 ms) carte 41 photos + 300 positions
+  1639.124  t0052795 suivi ok score 0.98 pos 1685,8148 net 52 (11 ms) carte 41 photos + 300 positions
+  1639.275  envoyé lame_20261129_123525_eeq2026_0040.jpg (463 ko)
+  1639.290  t0052960 suivi ok score 0.98 pos 1936,8116 net 46 (10 ms) carte 41 photos + 300 positions
+  1639.462  t0053132 suivi ok score 0.99 pos 2339,8052 net 55 (10 ms) carte 41 photos + 300 positions
+  1639.627  t0053297 suivi ok score 1.00 pos 2342,8052 net 52 (9 ms) carte 41 photos + 300 positions
+  1639.794  t0053464 suivi ok score 1.00 pos 2354,8052 net 53 (9 ms) carte 41 photos + 300 positions
+  1639.923  photo 026_0042 à 2354,8052 (460 ko, 129 ms)
+  1639.968  t0053638 suivi ok score 1.00 pos 2354,8052 net 55 (10 ms) carte 42 photos + 300 positions
+  1640.147  t0053817 suivi ok score 1.00 pos 2354,8052 net 61 (10 ms) carte 42 photos + 300 positions
+  1640.306  t0053977 suivi ok score 1.00 pos 2354,8052 net 63 (11 ms) carte 42 photos + 300 positions
+  1640.449  envoyé lame_20261129_123525_eeq2026_0041.jpg (458 ko)
+  1640.485  t0054156 suivi ok score 1.00 pos 2354,8052 net 64 (11 ms) carte 42 photos + 300 positions
+  1640.646  t0054316 suivi ok score 1.00 pos 2354,8052 net 65 (10 ms) carte 42 photos + 300 positions
+  1640.813  t0054484 suivi ok score 1.00 pos 2354,8052 net 65 (11 ms) carte 42 photos + 300 positions
+  1640.985  t0054655 suivi ok score 1.00 pos 2354,8052 net 65 (10 ms) carte 42 photos + 300 positions
+  1641.001  envoyé lame_20261129_123525_eeq2026_0042.jpg (460 ko)
+  1641.159  t0054829 suivi ok score 1.00 pos 2354,8052 net 65 (10 ms) carte 42 photos + 300 positions
+  1641.317  t0054987 suivi ok score 1.00 pos 2354,8052 net 65 (10 ms) carte 42 photos + 300 positions
+  1641.476  t0055146 suivi ok score 1.00 pos 2354,8052 net 65 (10 ms) carte 42 photos + 300 positions
+  1641.652  t0055322 suivi ok score 1.00 pos 2354,8052 net 65 (10 ms) carte 42 photos + 300 positions
+  1641.828  t0055498 suivi ok score 1.00 pos 2354,8052 net 65 (11 ms) carte 42 photos + 300 positions
+  1641.984  t0055654 suivi ok score 1.00 pos 2354,8052 net 65 (10 ms) carte 42 photos + 300 positions
+  1642.152  t0055823 suivi ok score 1.00 pos 2354,8052 net 65 (11 ms) carte 42 photos + 300 positions
+  1642.314  t0055984 suivi ok score 1.00 pos 2354,8052 net 65 (11 ms) carte 42 photos + 300 positions
+  1642.487  t0056157 suivi ok score 1.00 pos 2354,8052 net 65 (11 ms) carte 42 photos + 300 positions
+  1642.645  t0056315 suivi ok score 1.00 pos 2354,8052 net 65 (10 ms) carte 42 photos + 300 positions
+  1642.819  t0056489 suivi ok score 1.00 pos 2354,8052 net 65 (11 ms) carte 42 photos + 300 positions
+  1642.927  reprise de mise au point au même endroit : netteté 69 contre 53 (reprise 1)
+  1642.982  t0056653 suivi ok score 1.00 pos 2354,8052 net 74 (11 ms) carte 42 photos + 300 positions
+  1643.069  photo 026_0043 à 2354,8052 (471 ko, 141 ms)
+  1643.153  t0056824 suivi ok score 1.00 pos 2354,8052 net 86 (11 ms) carte 43 photos + 300 positions
+  1643.339  t0057009 suivi ok score 1.00 pos 2354,8052 net 82 (11 ms) carte 43 photos + 300 positions
+  1643.493  t0057163 suivi ok score 1.00 pos 2354,8052 net 71 (10 ms) carte 43 photos + 300 positions
+  1643.644  envoyé lame_20261129_123525_eeq2026_0043.jpg (471 ko)
+  1643.661  t0057332 suivi ok score 1.00 pos 2354,8052 net 61 (11 ms) carte 43 photos + 300 positions
+  1643.836  t0057506 suivi ok score 1.00 pos 2354,8052 net 66 (11 ms) carte 43 photos + 300 positions
+  1643.999  t0057669 suivi ok score 1.00 pos 2354,8052 net 76 (11 ms) carte 43 photos + 300 positions
+  1644.173  t0057844 suivi ok score 1.00 pos 2354,8052 net 80 (11 ms) carte 43 photos + 300 positions
+  1644.330  t0058000 suivi ok score 1.00 pos 2354,8052 net 81 (10 ms) carte 43 photos + 300 positions
+  1644.497  t0058167 suivi ok score 1.00 pos 2354,8052 net 81 (10 ms) carte 43 photos + 300 positions
+  1644.671  t0058341 suivi ok score 1.00 pos 2354,8052 net 81 (11 ms) carte 43 photos + 300 positions
+  1644.834  t0058504 suivi ok score 1.00 pos 2354,8052 net 81 (11 ms) carte 43 photos + 300 positions
+  1645.006  t0058677 suivi ok score 1.00 pos 2354,8052 net 81 (12 ms) carte 43 photos + 300 positions
+  1645.166  t0058836 suivi ok score 1.00 pos 2354,8052 net 81 (10 ms) carte 43 photos + 300 positions
+  1645.335  t0059005 suivi ok score 1.00 pos 2354,8052 net 81 (11 ms) carte 43 photos + 300 positions
+  1645.499  t0059169 suivi ok score 1.00 pos 2354,8052 net 90 (11 ms) carte 43 photos + 300 positions
+  1645.499  reprise de mise au point au même endroit : netteté 90 contre 69 (reprise 2)
+  1645.632  photo 026_0044 à 2354,8052 (486 ko, 133 ms)
+  1645.670  t0059340 suivi ok score 1.00 pos 2354,8052 net 96 (10 ms) carte 44 photos + 300 positions
+  1645.844  t0059514 suivi ok score 1.00 pos 2354,8052 net 96 (11 ms) carte 44 photos + 300 positions
+  1646.003  t0059673 suivi ok score 1.00 pos 2354,8052 net 96 (11 ms) carte 44 photos + 300 positions
+  1646.176  t0059846 suivi ok score 1.00 pos 2354,8052 net 96 (10 ms) carte 44 photos + 300 positions
+  1646.269  envoyé lame_20261129_123525_eeq2026_0044.jpg (486 ko)
+  1646.353  t0060023 suivi ok score 1.00 pos 2354,8052 net 96 (11 ms) carte 44 photos + 300 positions
+  1646.518  t0060188 suivi ok score 1.00 pos 2354,8052 net 96 (10 ms) carte 44 photos + 300 positions
+  1646.687  t0060357 suivi ok score 1.00 pos 2354,8052 net 96 (11 ms) carte 44 photos + 300 positions
+  1646.864  t0060534 suivi ok score 1.00 pos 2354,8052 net 96 (11 ms) carte 44 photos + 300 positions
+  1647.023  t0060693 suivi ok score 1.00 pos 2354,8052 net 96 (11 ms) carte 44 photos + 300 positions
+  1647.191  t0060861 suivi ok score 1.00 pos 2354,8052 net 97 (11 ms) carte 44 photos + 300 positions
+  1647.353  t0061023 suivi ok score 1.00 pos 2354,8052 net 96 (10 ms) carte 44 photos + 300 positions
+  1647.516  t0061186 suivi ok score 1.00 pos 2354,8052 net 96 (11 ms) carte 44 photos + 300 positions
+  1647.699  t0061369 suivi ok score 1.00 pos 2354,8052 net 96 (11 ms) carte 44 photos + 300 positions
+  1647.854  t0061524 suivi ok score 1.00 pos 2354,8052 net 97 (11 ms) carte 44 photos + 300 positions
+  1648.017  t0061688 suivi ok score 1.00 pos 2354,8052 net 96 (11 ms) carte 44 photos + 300 positions
+  1648.184  t0061855 suivi ok score 1.00 pos 2354,8052 net 96 (11 ms) carte 44 photos + 300 positions
+  1648.363  t0062033 suivi ok score 1.00 pos 2354,8052 net 96 (10 ms) carte 44 photos + 300 positions
+  1648.521  t0062192 suivi ok score 1.00 pos 2354,8052 net 97 (11 ms) carte 44 photos + 300 positions
+  1648.678  t0062348 suivi ok score 1.00 pos 2354,8052 net 97 (11 ms) carte 44 photos + 300 positions
+  1648.854  t0062524 suivi ok score 1.00 pos 2354,8052 net 96 (10 ms) carte 44 photos + 300 positions
+  1649.015  t0062685 suivi ok score 1.00 pos 2354,8052 net 96 (10 ms) carte 44 photos + 300 positions
+  1649.192  t0062862 suivi ok score 1.00 pos 2354,8052 net 97 (11 ms) carte 44 photos + 300 positions
+  1649.356  t0063026 suivi ok score 1.00 pos 2354,8052 net 97 (11 ms) carte 44 photos + 300 positions
+  1649.516  t0063187 suivi ok score 1.00 pos 2354,8052 net 97 (11 ms) carte 44 photos + 300 positions
+  1649.688  t0063359 suivi ok score 1.00 pos 2354,8052 net 96 (11 ms) carte 44 photos + 300 positions
+  1649.852  t0063522 suivi ok score 1.00 pos 2354,8052 net 96 (10 ms) carte 44 photos + 300 positions
+  1650.025  t0063695 suivi ok score 1.00 pos 2354,8052 net 97 (10 ms) carte 44 photos + 300 positions
+  1650.183  t0063853 suivi ok score 1.00 pos 2354,8052 net 97 (10 ms) carte 44 photos + 300 positions
+  1650.348  t0064018 suivi ok score 1.00 pos 2354,8052 net 97 (11 ms) carte 44 photos + 300 positions
+  1650.520  t0064191 suivi ok score 1.00 pos 2354,8052 net 97 (11 ms) carte 44 photos + 300 positions
+  1650.684  t0064354 suivi ok score 1.00 pos 2354,8052 net 97 (10 ms) carte 44 photos + 300 positions
+  1650.857  t0064527 suivi ok score 1.00 pos 2354,8052 net 97 (10 ms) carte 44 photos + 300 positions
+  1651.015  t0064686 suivi ok score 1.00 pos 2354,8052 net 98 (11 ms) carte 44 photos + 300 positions
+  1651.189  t0064859 suivi ok score 1.00 pos 2354,8052 net 97 (11 ms) carte 44 photos + 300 positions
+  1651.355  t0065025 suivi ok score 1.00 pos 2354,8052 net 97 (10 ms) carte 44 photos + 300 positions
+  1651.520  t0065190 suivi ok score 0.99 pos 2354,8052 net 90 (10 ms) carte 44 photos + 300 positions
+  1651.689  t0065359 suivi ok score 1.00 pos 2354,8052 net 86 (10 ms) carte 44 photos + 300 positions
+  1651.852  t0065522 suivi ok score 1.00 pos 2354,8052 net 96 (10 ms) carte 44 photos + 300 positions
+  1652.022  t0065692 suivi ok score 1.00 pos 2354,8052 net 98 (11 ms) carte 44 photos + 300 positions
+  1652.181  t0065851 suivi ok score 1.00 pos 2354,8052 net 97 (10 ms) carte 44 photos + 300 positions
+  1652.358  t0066028 suivi ok score 1.00 pos 2354,8052 net 97 (10 ms) carte 44 photos + 300 positions
+  1652.521  t0066192 suivi ok score 1.00 pos 2354,8052 net 96 (11 ms) carte 44 photos + 300 positions
+  1652.684  t0066354 suivi ok score 1.00 pos 2354,8052 net 96 (10 ms) carte 44 photos + 300 positions
+  1652.853  t0066524 suivi ok score 0.99 pos 2557,8020 net 90 (11 ms) carte 44 photos + 300 positions
+  1653.016  t0066687 suivi ok score 0.99 pos 2680,8006 net 93 (10 ms) carte 44 photos + 300 positions
+  1653.189  t0066859 suivi ok score 1.00 pos 2761,7988 net 98 (10 ms) carte 44 photos + 300 positions
+  1653.352  t0067023 suivi ok score 1.00 pos 2772,7988 net 99 (10 ms) carte 44 photos + 300 positions
+  1653.526  t0067196 suivi ok score 1.00 pos 2783,7988 net 98 (10 ms) carte 44 photos + 300 positions
+  1653.557  photo 026_0045 à 2772,7988 (485 ko, 139 ms)
+  1653.701  t0067371 suivi ok score 1.00 pos 2795,7988 net 97 (11 ms) carte 45 photos + 300 positions
+  1653.870  t0067540 suivi ok score 0.98 pos 2808,7988 net 94 (10 ms) carte 45 photos + 300 positions
+  1654.037  t0067707 suivi ok score 0.97 pos 2832,7988 net 97 (11 ms) carte 45 photos + 300 positions
+  1654.205  t0067875 suivi ok score 1.00 pos 2844,7988 net 95 (10 ms) carte 45 photos + 300 positions
+  1654.319  envoyé lame_20261129_123525_eeq2026_0045.jpg (485 ko)
+  1654.373  t0068043 suivi ok score 1.00 pos 2844,7988 net 94 (11 ms) carte 45 photos + 300 positions
+  1654.535  t0068205 suivi ok score 1.00 pos 2844,7988 net 94 (10 ms) carte 45 photos + 300 positions
+  1654.698  t0068369 suivi ok score 1.00 pos 2844,7988 net 97 (11 ms) carte 45 photos + 300 positions
+  1654.872  t0068542 suivi ok score 1.00 pos 2844,7988 net 96 (11 ms) carte 45 photos + 300 positions
+  1655.040  t0068710 suivi ok score 1.00 pos 2844,7988 net 98 (10 ms) carte 45 photos + 300 positions
+  1655.205  t0068875 suivi ok score 1.00 pos 2844,7988 net 98 (10 ms) carte 45 photos + 300 positions
+  1655.380  t0069050 suivi ok score 1.00 pos 2844,7988 net 100 (11 ms) carte 45 photos + 300 positions
+  1655.536  t0069207 suivi ok score 1.00 pos 2844,8004 net 99 (11 ms) carte 45 photos + 300 positions
+  1655.709  t0069379 suivi ok score 0.97 pos 2844,8047 net 93 (11 ms) carte 45 photos + 300 positions
+  1655.870  t0069541 suivi ok score 0.98 pos 2856,8143 net 89 (11 ms) carte 45 photos + 300 positions
+  1655.987  photo 026_0046 à 2856,8116 (484 ko, 136 ms)
+  1656.052  t0069722 suivi ok score 1.00 pos 2868,8207 net 98 (11 ms) carte 46 photos + 300 positions
+  1656.210  t0069880 suivi ok score 1.00 pos 2868,8207 net 102 (10 ms) carte 46 photos + 300 positions
+  1656.375  t0070045 suivi ok score 1.00 pos 2868,8207 net 101 (10 ms) carte 46 photos + 300 positions
+  1656.493  envoyé lame_20261129_123525_eeq2026_0046.jpg (484 ko)
+  1656.555  t0070226 suivi ok score 1.00 pos 2868,8207 net 101 (11 ms) carte 46 photos + 300 positions
+  1656.721  t0070392 suivi ok score 1.00 pos 2868,8221 net 96 (11 ms) carte 46 photos + 300 positions
+  1656.885  t0070555 suivi ok score 1.00 pos 2868,8207 net 95 (10 ms) carte 46 photos + 300 positions
+  1657.053  t0070723 suivi ok score 1.00 pos 2868,8207 net 96 (10 ms) carte 46 photos + 300 positions
+  1657.218  t0070888 suivi ok score 1.00 pos 2868,8207 net 94 (10 ms) carte 46 photos + 300 positions
+  1657.389  t0071059 suivi ok score 1.00 pos 2868,8207 net 95 (11 ms) carte 46 photos + 300 positions
+  1657.553  t0071223 suivi ok score 1.00 pos 2868,8207 net 94 (10 ms) carte 46 photos + 300 positions
+  1657.719  t0071389 suivi ok score 1.00 pos 2868,8207 net 93 (10 ms) carte 46 photos + 300 positions
+  1657.888  t0071558 suivi ok score 1.00 pos 2868,8211 net 94 (10 ms) carte 46 photos + 300 positions
+  1658.054  t0071724 suivi ok score 1.00 pos 2868,8221 net 95 (10 ms) carte 46 photos + 300 positions
+  1658.229  t0071899 suivi ok score 1.00 pos 2868,8207 net 94 (11 ms) carte 46 photos + 300 positions
+  1658.384  t0072054 suivi ok score 0.99 pos 2879,8207 net 90 (11 ms) carte 46 photos + 300 positions
+  1658.563  t0072233 suivi ok score 0.99 pos 2987,8196 net 84 (11 ms) carte 46 photos + 300 positions
+  1658.723  t0072393 suivi ok score 1.00 pos 3155,8175 net 82 (10 ms) carte 46 photos + 300 positions
+  1658.885  t0072555 suivi ok score 1.00 pos 3167,8175 net 85 (10 ms) carte 46 photos + 300 positions
+  1659.050  t0072720 suivi ok score 1.00 pos 3167,8175 net 83 (10 ms) carte 46 photos + 300 positions
+  1659.185  photo 026_0047 à 3167,8175 (474 ko, 148 ms)
+  1659.227  t0072898 suivi ok score 1.00 pos 3187,8175 net 86 (11 ms) carte 47 photos + 300 positions
+  1659.399  t0073069 suivi ok score 0.98 pos 3247,8160 net 89 (10 ms) carte 47 photos + 300 positions
+  1659.558  t0073228 suivi ok score 0.98 pos 3433,8143 net 81 (10 ms) carte 47 photos + 300 positions
+  1659.743  t0073413 suivi ok score 0.98 pos 3537,8127 net 88 (10 ms) carte 47 photos + 300 positions
+  1659.904  t0073574 suivi ok score 1.00 pos 3549,8127 net 90 (10 ms) carte 47 photos + 300 positions
+  1660.086  t0073757 suivi ok score 0.99 pos 3581,8111 net 88 (10 ms) carte 47 photos + 300 positions
+  1660.114  photo 026_0048 à 3561,8112 (468 ko, 130 ms)
+  1660.247  t0073918 suivi ok score 1.00 pos 3597,8111 net 86 (11 ms) carte 48 photos + 300 positions
+  1660.398  envoyé lame_20261129_123525_eeq2026_0047.jpg (474 ko)
+  1660.407  t0074077 suivi ok score 1.00 pos 3608,8111 net 88 (10 ms) carte 48 photos + 300 positions
+  1660.586  t0074257 suivi ok score 1.00 pos 3609,8111 net 91 (11 ms) carte 48 photos + 300 positions
+  1660.754  t0074424 suivi ok score 0.99 pos 3609,8111 net 92 (10 ms) carte 48 photos + 300 positions
+  1660.922  t0074593 suivi ok score 1.00 pos 3609,8111 net 93 (11 ms) carte 48 photos + 300 positions
+  1661.094  t0074764 suivi ok score 1.00 pos 3609,8111 net 93 (10 ms) carte 48 photos + 300 positions
+  1661.253  t0074923 suivi ok score 1.00 pos 3609,8111 net 92 (10 ms) carte 48 photos + 300 positions
+  1661.423  t0075093 suivi ok score 1.00 pos 3609,8111 net 92 (10 ms) carte 48 photos + 300 positions
+  1661.585  t0075255 suivi ok score 1.00 pos 3609,8111 net 93 (10 ms) carte 48 photos + 300 positions
+  1661.756  t0075426 suivi ok score 1.00 pos 3609,8111 net 93 (10 ms) carte 48 photos + 300 positions
+  1661.921  t0075591 suivi ok score 1.00 pos 3609,8111 net 93 (11 ms) carte 48 photos + 300 positions
+  1662.091  t0075762 suivi ok score 1.00 pos 3609,8111 net 92 (11 ms) carte 48 photos + 300 positions
+  1662.254  t0075924 suivi ok score 1.00 pos 3609,8111 net 93 (10 ms) carte 48 photos + 300 positions
+  1662.426  t0076096 suivi ok score 1.00 pos 3609,8111 net 94 (11 ms) carte 48 photos + 300 positions
+  1662.587  t0076257 suivi ok score 1.00 pos 3609,8111 net 93 (10 ms) carte 48 photos + 300 positions
+  1662.761  t0076431 suivi ok score 1.00 pos 3609,8111 net 93 (10 ms) carte 48 photos + 300 positions
+  1662.924  t0076595 suivi ok score 1.00 pos 3609,8111 net 93 (11 ms) carte 48 photos + 300 positions
+  1663.088  t0076758 suivi ok score 1.00 pos 3609,8111 net 93 (10 ms) carte 48 photos + 300 positions
+  1663.256  t0076926 suivi ok score 1.00 pos 3609,8111 net 93 (10 ms) carte 48 photos + 300 positions
+  1663.423  t0077094 suivi ok score 1.00 pos 3609,8111 net 93 (11 ms) carte 48 photos + 300 positions
+  1663.591  t0077261 suivi ok score 1.00 pos 3609,8111 net 93 (10 ms) carte 48 photos + 300 positions
+  1663.756  t0077427 suivi ok score 1.00 pos 3609,8111 net 93 (11 ms) carte 48 photos + 300 positions
+  1663.926  t0077596 suivi ok score 1.00 pos 3609,8111 net 93 (10 ms) carte 48 photos + 300 positions
+  1664.086  t0077756 suivi ok score 1.00 pos 3609,8111 net 93 (10 ms) carte 48 photos + 300 positions
+  1664.261  t0077932 suivi ok score 1.00 pos 3609,8111 net 92 (11 ms) carte 48 photos + 300 positions
+  1664.428  t0078098 suivi ok score 1.00 pos 3609,8111 net 93 (10 ms) carte 48 photos + 300 positions
+  1664.591  t0078261 suivi ok score 1.00 pos 3609,8111 net 93 (10 ms) carte 48 photos + 300 positions
+  1664.756  t0078426 suivi ok score 1.00 pos 3609,8111 net 93 (10 ms) carte 48 photos + 300 positions
+  1664.924  t0078595 suivi ok score 1.00 pos 3609,8111 net 93 (11 ms) carte 48 photos + 300 positions
+  1665.090  t0078760 suivi ok score 1.00 pos 3609,8111 net 92 (10 ms) carte 48 photos + 300 positions
+  1665.264  t0078934 suivi ok score 1.00 pos 3609,8111 net 93 (11 ms) carte 48 photos + 300 positions
+  1665.422  t0079092 suivi ok score 1.00 pos 3609,8111 net 92 (11 ms) carte 48 photos + 300 positions
+  1665.600  t0079271 suivi ok score 1.00 pos 3609,8111 net 92 (11 ms) carte 48 photos + 300 positions
+  1665.756  t0079427 suivi ok score 1.00 pos 3609,8111 net 90 (11 ms) carte 48 photos + 300 positions
+  1665.919  t0079589 suivi ok score 1.00 pos 3609,8111 net 88 (10 ms) carte 48 photos + 300 positions
+  1666.093  t0079763 suivi ok score 1.00 pos 3609,8111 net 86 (10 ms) carte 48 photos + 300 positions
+  1666.255  t0079926 suivi ok score 1.00 pos 3609,8111 net 85 (11 ms) carte 48 photos + 300 positions
+  1666.428  t0080098 suivi ok score 1.00 pos 3609,8111 net 86 (10 ms) carte 48 photos + 300 positions
+  1666.587  t0080257 suivi ok score 1.00 pos 3609,8111 net 89 (10 ms) carte 48 photos + 300 positions
+  1666.754  t0080424 suivi ok score 1.00 pos 3609,8111 net 91 (11 ms) carte 48 photos + 300 positions
+  1666.922  t0080592 suivi ok score 1.00 pos 3609,8111 net 94 (11 ms) carte 48 photos + 300 positions
+  1667.088  t0080759 suivi ok score 1.00 pos 3609,8111 net 95 (11 ms) carte 48 photos + 300 positions
+  1667.259  t0080929 suivi ok score 1.00 pos 3609,8111 net 95 (10 ms) carte 48 photos + 300 positions
+  1667.421  t0081091 suivi ok score 1.00 pos 3609,8111 net 96 (10 ms) carte 48 photos + 300 positions
+  1667.592  t0081262 suivi ok score 1.00 pos 3609,8111 net 98 (11 ms) carte 48 photos + 300 positions
+  1667.756  t0081427 suivi ok score 1.00 pos 3609,8111 net 98 (11 ms) carte 48 photos + 300 positions
+  1667.923  t0081593 suivi ok score 1.00 pos 3609,8111 net 98 (10 ms) carte 48 photos + 300 positions
+  1668.097  t0081767 suivi ok score 1.00 pos 3609,8111 net 99 (11 ms) carte 48 photos + 300 positions
+  1668.254  t0081924 suivi ok score 1.00 pos 3609,8111 net 99 (10 ms) carte 48 photos + 300 positions
+  1668.425  t0082096 suivi ok score 1.00 pos 3609,8111 net 100 (11 ms) carte 48 photos + 300 positions
+  1668.586  t0082256 suivi ok score 1.00 pos 3609,8111 net 100 (10 ms) carte 48 photos + 300 positions
+  1668.752  t0082422 suivi ok score 1.00 pos 3609,8111 net 100 (11 ms) carte 48 photos + 300 positions
+  1668.923  t0082593 suivi ok score 1.00 pos 3609,8111 net 100 (11 ms) carte 48 photos + 300 positions
+  1669.086  t0082757 suivi ok score 1.00 pos 3609,8111 net 100 (11 ms) carte 48 photos + 300 positions
+  1669.261  t0082931 suivi ok score 1.00 pos 3609,8111 net 101 (11 ms) carte 48 photos + 300 positions
+  1669.425  t0083095 suivi ok score 1.00 pos 3609,8111 net 100 (11 ms) carte 48 photos + 300 positions
+  1669.602  t0083272 suivi ok score 1.00 pos 3609,8111 net 100 (11 ms) carte 48 photos + 300 positions
+  1669.758  t0083428 suivi ok score 0.96 pos 3609,8111 net 94 (10 ms) carte 48 photos + 300 positions
+  1669.921  t0083592 suivi ok score 0.99 pos 3609,8111 net 98 (11 ms) carte 48 photos + 300 positions
+  1670.092  t0083763 suivi ok score 1.00 pos 3609,8111 net 101 (11 ms) carte 48 photos + 300 positions
+  1670.255  t0083925 suivi ok score 1.00 pos 3609,8111 net 100 (11 ms) carte 48 photos + 300 positions
+  1670.425  t0084095 suivi ok score 1.00 pos 3609,8111 net 100 (10 ms) carte 48 photos + 300 positions
+  1670.596  t0084266 suivi ok score 1.00 pos 3609,8111 net 99 (10 ms) carte 48 photos + 300 positions
+  1670.759  t0084429 suivi ok score 1.00 pos 3609,8111 net 98 (10 ms) carte 48 photos + 300 positions
+  1670.918  t0084588 suivi ok score 1.00 pos 3609,8111 net 96 (10 ms) carte 48 photos + 300 positions
+  1671.091  t0084762 suivi ok score 1.00 pos 3609,8111 net 97 (11 ms) carte 48 photos + 300 positions
+  1671.253  t0084924 suivi ok score 1.00 pos 3609,8111 net 97 (11 ms) carte 48 photos + 300 positions
+  1671.430  t0085100 suivi ok score 1.00 pos 3609,8111 net 96 (11 ms) carte 48 photos + 300 positions
+  1671.589  t0085259 suivi ok score 1.00 pos 3609,8111 net 96 (10 ms) carte 48 photos + 300 positions
+  1671.750  t0085421 suivi ok score 1.00 pos 3609,8111 net 96 (11 ms) carte 48 photos + 300 positions
+  1671.926  t0085597 suivi ok score 1.00 pos 3609,8111 net 95 (11 ms) carte 48 photos + 300 positions
+  1672.085  t0085756 suivi ok score 1.00 pos 3609,8111 net 95 (11 ms) carte 48 photos + 300 positions
+  1672.254  t0085924 suivi ok score 1.00 pos 3609,8095 net 95 (10 ms) carte 48 photos + 300 positions
+  1672.425  t0086095 suivi ok score 1.00 pos 3609,8095 net 97 (11 ms) carte 48 photos + 300 positions
+  1672.590  t0086261 suivi ok score 1.00 pos 3609,8095 net 94 (11 ms) carte 48 photos + 300 positions
+  1672.760  t0086431 suivi ok score 1.00 pos 3621,8095 net 95 (11 ms) carte 48 photos + 300 positions
+  1672.923  t0086593 suivi ok score 1.00 pos 3633,8095 net 93 (10 ms) carte 48 photos + 300 positions
+  1673.099  t0086769 suivi ok score 1.00 pos 3728,8084 net 94 (11 ms) carte 48 photos + 300 positions
+  1673.181  photo 026_0049 à 3681,8095 (477 ko, 139 ms)
+  1673.249  t0086919 suivi ok score 0.99 pos 3784,8080 net 92 (10 ms) carte 49 photos + 300 positions
+  1673.431  t0087101 suivi ok score 1.00 pos 3820,8079 net 90 (11 ms) carte 49 photos + 300 positions
+  1673.563  photo 026_0050 à 3820,8079 (472 ko, 131 ms)
+  1673.578  t0087248 suivi ok score 0.98 pos 3924,8064 net 96 (10 ms) carte 50 photos + 300 positions
+  1673.749  t0087419 suivi ok score 0.97 pos 4107,8048 net 82 (10 ms) carte 50 photos + 300 positions
+  1673.803  envoyé lame_20261129_123525_eeq2026_0048.jpg (468 ko)
+  1673.930  t0087600 suivi ok score 0.93 pos 4368,8005 net 72 (10 ms) carte 50 photos + 300 positions
+  1674.080  t0087751 suivi ok score 0.98 pos 4774,7952 net 86 (9 ms) carte 50 photos + 300 positions
+  1674.259  t0087929 suivi ok score 0.97 pos 4843,7937 net 94 (10 ms) carte 50 photos + 300 positions
+  1674.339  envoyé lame_20261129_123525_eeq2026_0049.jpg (477 ko)
+  1674.424  t0088094 suivi ok score 1.00 pos 4858,7937 net 92 (10 ms) carte 50 photos + 300 positions
+  1674.595  photo 026_0051 à 4869,7937 (477 ko, 133 ms)
+  1674.595  t0088265 suivi ok score 0.97 pos 5109,7907 net 78 (10 ms) carte 51 photos + 300 positions
+  1674.777  t0088447 suivi ok score 0.98 pos 5408,7863 net 83 (10 ms) carte 51 photos + 300 positions
+  1674.931  t0088601 suivi ok score 0.98 pos 5669,7827 net 83 (9 ms) carte 51 photos + 300 positions
+  1675.110  t0088780 suivi ok score 1.00 pos 5694,7842 net 102 (10 ms) carte 51 photos + 300 positions
+  1675.162  envoyé lame_20261129_123525_eeq2026_0050.jpg (472 ko)
+  1675.278  t0088948 suivi ok score 1.00 pos 5694,7842 net 102 (9 ms) carte 51 photos + 300 positions
+  1675.442  t0089112 suivi ok score 1.00 pos 5694,7841 net 102 (10 ms) carte 51 photos + 300 positions
+  1675.443  photo 026_0052 à 5694,7842 (491 ko, 140 ms)
+  1675.617  t0089288 suivi ok score 1.00 pos 5694,7842 net 103 (11 ms) carte 52 photos + 300 positions
+  1675.623  envoyé lame_20261129_123525_eeq2026_0051.jpg (477 ko)
+  1675.787  t0089457 suivi ok score 1.00 pos 5694,7874 net 103 (10 ms) carte 52 photos + 300 positions
+  1675.964  t0089634 suivi ok score 1.00 pos 5694,7874 net 105 (10 ms) carte 52 photos + 300 positions
+  1676.125  t0089796 suivi ok score 1.00 pos 5694,7890 net 107 (11 ms) carte 52 photos + 300 positions
+  1676.302  t0089972 suivi ok score 0.98 pos 5746,8213 net 52 (10 ms) carte 52 photos + 300 positions
+  1676.459  t0090129 suivi ok score 0.95 pos 5822,8736 net 69 (9 ms) carte 52 photos + 300 positions
+  1676.624  t0090294 suivi ok score 1.00 pos 5838,8830 net 102 (10 ms) carte 52 photos + 300 positions
+  1676.792  t0090462 suivi ok score 1.00 pos 5838,8830 net 105 (9 ms) carte 52 photos + 300 positions
+  1676.952  t0090622 suivi ok score 1.00 pos 5838,8830 net 104 (10 ms) carte 52 photos + 300 positions
+  1676.992  photo 026_0053 à 5838,8830 (487 ko, 132 ms)
+  1677.113  t0090783 suivi ok score 1.00 pos 5838,8830 net 99 (10 ms) carte 53 photos + 300 positions
+  1677.305  t0090975 suivi ok score 0.98 pos 5886,8830 net 80 (10 ms) carte 53 photos + 300 positions
+  1677.465  t0091136 suivi ok score 0.95 pos 6635,8722 net 57 (10 ms) carte 53 photos + 300 positions
+  1677.555  envoyé lame_20261129_123525_eeq2026_0052.jpg (491 ko)
+  1677.636  t0091306 suivi ok score 0.96 pos 7019,8673 net 68 (10 ms) carte 53 photos + 300 positions
+  1677.818  t0091488 suivi ok score 1.00 pos 7124,8656 net 103 (10 ms) carte 53 photos + 300 positions
+  1677.972  t0091642 suivi ok score 1.00 pos 7128,8656 net 107 (11 ms) carte 53 photos + 300 positions
+  1678.125  envoyé lame_20261129_123525_eeq2026_0053.jpg (487 ko)
+  1678.148  t0091818 suivi ok score 1.00 pos 7128,8656 net 108 (10 ms) carte 53 photos + 300 positions
+  1678.173  photo 026_0054 à 7128,8656 (488 ko, 119 ms)
+  1678.300  t0091970 suivi ok score 1.00 pos 7128,8656 net 104 (10 ms) carte 54 photos + 300 positions
+  1678.468  t0092138 suivi ok score 0.99 pos 7116,8683 net 102 (11 ms) carte 54 photos + 300 positions
+  1678.590  envoyé lame_20261129_123525_eeq2026_0054.jpg (488 ko)
+  1678.643  t0092313 suivi ok score 1.00 pos 7116,8688 net 103 (11 ms) carte 54 photos + 300 positions
+  1678.814  t0092485 suivi ok score 1.00 pos 7104,8688 net 106 (11 ms) carte 54 photos + 300 positions
+  1678.977  t0092647 suivi ok score 1.00 pos 7068,8704 net 102 (10 ms) carte 54 photos + 300 positions
+  1679.143  t0092814 suivi ok score 1.00 pos 7056,8700 net 101 (11 ms) carte 54 photos + 300 positions
+  1679.314  t0092984 suivi ok score 1.00 pos 7056,8704 net 100 (11 ms) carte 54 photos + 300 positions
+  1679.473  t0093143 suivi ok score 0.98 pos 7056,8704 net 101 (10 ms) carte 54 photos + 300 positions
+  1679.649  t0093319 suivi ok score 1.00 pos 7020,8719 net 105 (10 ms) carte 54 photos + 300 positions
+  1679.812  t0093482 suivi ok score 1.00 pos 7020,8719 net 106 (10 ms) carte 54 photos + 300 positions
+  1679.971  t0093642 suivi ok score 1.00 pos 7020,8720 net 107 (11 ms) carte 54 photos + 300 positions
+  1680.155  t0093825 suivi ok score 0.99 pos 7008,8692 net 105 (11 ms) carte 54 photos + 300 positions
+  1680.221  photo 026_0055 à 7012,8704 (489 ko, 134 ms)
+  1680.320  t0093990 suivi ok score 0.82 pos 6997,8607 net 44 (10 ms) carte 55 photos + 300 positions
+  1680.491  t0094162 suivi ok score 0.99 pos 6817,7332 net 94 (11 ms) carte 55 photos + 300 positions
+  1680.656  t0094326 suivi ok score 1.00 pos 6817,7318 net 107 (10 ms) carte 55 photos + 300 positions
+  1680.762  envoyé lame_20261129_123525_eeq2026_0055.jpg (489 ko)
+  1680.831  t0094502 suivi ok score 1.00 pos 6816,7318 net 107 (11 ms) carte 55 photos + 300 positions
+  1680.970  photo 026_0056 à 6816,7318 (478 ko, 138 ms)
+  1680.991  t0094662 suivi ok score 0.97 pos 6781,7127 net 74 (11 ms) carte 56 photos + 300 positions
+  1681.173  t0094843 suivi ok score 0.98 pos 6725,6716 net 96 (10 ms) carte 56 photos + 300 positions
+  1681.339  t0095009 suivi ok score 0.99 pos 6713,6665 net 102 (10 ms) carte 56 photos + 300 positions
+  1681.455  envoyé lame_20261129_123525_eeq2026_0056.jpg (478 ko)
+  1681.504  t0095174 suivi ok score 1.00 pos 6713,6649 net 106 (10 ms) carte 56 photos + 300 positions
+  1681.637  photo 026_0057 à 6713,6649 (474 ko, 133 ms)
+  1681.687  t0095358 suivi ok score 0.94 pos 6546,5427 net 44 (10 ms) carte 57 photos + 300 positions
+  1681.865  t0095536 suivi ok score 1.00 pos 6474,4869 net 101 (11 ms) carte 57 photos + 300 positions
+  1682.020  t0095690 suivi ok score 1.00 pos 6474,4869 net 102 (10 ms) carte 57 photos + 300 positions
+  1682.187  t0095857 suivi ok score 1.00 pos 6472,4854 net 104 (10 ms) carte 57 photos + 300 positions
+  1682.270  photo 026_0058 à 6474,4869 (489 ko, 142 ms)
+  1682.347  t0096018 suivi ok score 0.95 pos 6463,4757 net 88 (11 ms) carte 58 photos + 300 positions
+  1682.515  t0096186 suivi ok score 0.96 pos 6427,4504 net 96 (11 ms) carte 58 photos + 300 positions
+  1682.684  t0096354 suivi ok score 1.00 pos 6426,4470 net 105 (10 ms) carte 58 photos + 300 positions
+  1682.854  t0096524 suivi ok score 1.00 pos 6426,4470 net 104 (10 ms) carte 58 photos + 300 positions
+  1682.987  photo 026_0059 à 6426,4470 (489 ko, 121 ms)
+  1683.032  t0096703 suivi ok score 1.00 pos 6426,4470 net 103 (11 ms) carte 59 photos + 300 positions
+  1683.205  t0096875 suivi ok score 0.94 pos 6414,4482 net 95 (10 ms) carte 59 photos + 300 positions
+  1683.215  envoyé lame_20261129_123525_eeq2026_0057.jpg (474 ko)
+  1683.378  t0097048 suivi ok score 1.00 pos 6020,4550 net 101 (10 ms) carte 59 photos + 300 positions
+  1683.531  t0097201 suivi ok score 1.00 pos 6020,4550 net 104 (10 ms) carte 59 photos + 300 positions
+  1683.713  t0097383 suivi ok score 0.98 pos 5211,4677 net 86 (9 ms) carte 59 photos + 300 positions
+  1683.876  t0097546 suivi ok score 0.95 pos 4746,4753 net 67 (9 ms) carte 59 photos + 300 positions
+  1683.972  photo en mouvement lent (60 % du champ, 4 u/s)
+  1684.065  t0097735 suivi ok score 0.99 pos 4567,4780 net 95 (10 ms) carte 59 photos + 300 positions
+  1684.116  photo 026_0060 à 4591,4769 (487 ko, 144 ms)
+  1684.227  t0097898 suivi ok score 0.99 pos 4292,4817 net 92 (11 ms) carte 60 photos + 300 positions
+  1684.417  t0098087 suivi ok score 0.96 pos 3981,4881 net 68 (9 ms) carte 60 photos + 300 positions
+  1684.571  t0098241 suivi ok score 0.98 pos 3670,4927 net 85 (9 ms) carte 60 photos + 300 positions
+  1684.742  t0098413 suivi ok score 0.98 pos 3518,4954 net 96 (11 ms) carte 60 photos + 300 positions
+  1684.908  t0098578 suivi ok score 0.97 pos 3384,4975 net 94 (10 ms) carte 60 photos + 300 positions
+  1684.930  envoyé lame_20261129_123525_eeq2026_0058.jpg (489 ko)
+  1685.074  t0098744 suivi ok score 0.99 pos 3312,4990 net 100 (10 ms) carte 60 photos + 300 positions
+  1685.242  t0098912 suivi ok score 1.00 pos 3300,4976 net 103 (10 ms) carte 60 photos + 300 positions
+  1685.337  envoyé lame_20261129_123525_eeq2026_0059.jpg (489 ko)
+  1685.398  t0099068 suivi ok score 1.00 pos 3300,4975 net 104 (10 ms) carte 60 photos + 300 positions
+  1685.399  photo 026_0061 à 3300,4975 (490 ko, 132 ms)
+  1685.570  t0099240 suivi ok score 1.00 pos 3300,4975 net 106 (10 ms) carte 61 photos + 300 positions
+  1685.734  t0099404 suivi ok score 1.00 pos 3300,4975 net 104 (10 ms) carte 61 photos + 300 positions
+  1685.853  envoyé lame_20261129_123525_eeq2026_0060.jpg (487 ko)
+  1685.904  t0099574 suivi ok score 1.00 pos 3300,4975 net 103 (10 ms) carte 61 photos + 300 positions
+  1686.077  t0099747 suivi ok score 1.00 pos 3300,4975 net 107 (11 ms) carte 61 photos + 300 positions
+  1686.245  t0099915 suivi ok score 0.98 pos 3264,4753 net 45 (10 ms) carte 61 photos + 300 positions
+  1686.414  t0100084 suivi ok score 0.97 pos 3168,4017 net 47 (10 ms) carte 61 photos + 300 positions
+  1686.580  t0100250 suivi ok score 1.00 pos 3132,3781 net 106 (9 ms) carte 61 photos + 300 positions
+  1686.745  t0100415 suivi ok score 0.98 pos 3129,3722 net 103 (11 ms) carte 61 photos + 300 positions
+  1686.907  t0100577 suivi ok score 0.97 pos 3085,3466 net 70 (10 ms) carte 61 photos + 300 positions
+  1687.078  t0100748 suivi ok score 0.96 pos 3022,2984 net 64 (10 ms) carte 61 photos + 300 positions
+  1687.243  t0100913 suivi ok score 0.98 pos 2969,2594 net 76 (9 ms) carte 61 photos + 300 positions
+  1687.412  t0101082 suivi ok score 0.97 pos 2929,2258 net 81 (10 ms) carte 61 photos + 300 positions
+  1687.573  t0101243 suivi ok score 0.98 pos 2894,1984 net 90 (10 ms) carte 61 photos + 300 positions
+  1687.608  photo en mouvement lent (75 % du champ, 25 u/s)
+  1687.608  ATTENTION pas trop grand (75 % du champ) : recouvrement insuffisant
+  1687.745  photo 026_0062 à 2883,1962 (473 ko, 137 ms)
+  1687.751  t0101421 suivi ok score 0.98 pos 2858,1774 net 80 (10 ms) carte 62 photos + 300 positions
+  1687.918  t0101588 suivi ok score 0.96 pos 2798,1391 net 60 (10 ms) carte 62 photos + 300 positions
+  1688.081  t0101751 suivi ok score 0.99 pos 2752,1041 net 86 (9 ms) carte 62 photos + 300 positions
+  1688.263  t0101933 suivi ok score 0.98 pos 2719,786 net 76 (9 ms) carte 62 photos + 300 positions
+  1688.276  envoyé lame_20261129_123525_eeq2026_0061.jpg (490 ko)
+  1688.424  t0102094 suivi ok score 0.98 pos 2672,419 net 82 (10 ms) carte 62 photos + 300 positions
+  1688.591  t0102262 suivi ok score 0.97 pos 2656,286 net 95 (11 ms) carte 62 photos + 300 positions
+  1688.762  t0102432 suivi ok score 0.96 pos 2644,244 net 102 (10 ms) carte 62 photos + 300 positions
+  1688.889  envoyé lame_20261129_123525_eeq2026_0062.jpg (473 ko)
+  1688.938  t0102608 suivi ok score 1.00 pos 2644,228 net 103 (10 ms) carte 62 photos + 300 positions
+  1688.976  photo 026_0063 à 2644,228 (497 ko, 131 ms)
+  1689.097  t0102768 suivi ok score 1.00 pos 2644,228 net 105 (11 ms) carte 63 photos + 300 positions
+  1689.262  t0102933 suivi ok score 1.00 pos 2644,228 net 105 (11 ms) carte 63 photos + 300 positions
+  1689.442  t0103112 suivi ok score 1.00 pos 2644,228 net 104 (11 ms) carte 63 photos + 300 positions
+  1689.448  envoyé lame_20261129_123525_eeq2026_0063.jpg (497 ko)
+  1689.610  t0103280 suivi ok score 1.00 pos 2644,228 net 103 (10 ms) carte 63 photos + 300 positions
+  1689.778  t0103449 suivi ok score 1.00 pos 2644,228 net 104 (11 ms) carte 63 photos + 300 positions
+  1689.943  t0103614 suivi ok score 1.00 pos 2644,216 net 103 (11 ms) carte 63 photos + 300 positions
+  1690.113  t0103783 suivi ok score 1.00 pos 2644,212 net 102 (11 ms) carte 63 photos + 300 positions
+  1690.279  t0103949 suivi ok score 1.00 pos 2644,212 net 102 (11 ms) carte 63 photos + 300 positions
+  1690.443  t0104114 suivi ok score 1.00 pos 2644,223 net 104 (11 ms) carte 63 photos + 300 positions
+  1690.614  t0104284 suivi ok score 1.00 pos 2644,228 net 104 (10 ms) carte 63 photos + 300 positions
+  1690.776  t0104447 suivi ok score 1.00 pos 2644,228 net 102 (11 ms) carte 63 photos + 300 positions
+  1690.962  t0104631 suivi ok score 1.00 pos 2644,228 net 103 (13 ms) carte 63 photos + 300 positions
+  1691.113  t0104783 suivi ok score 1.00 pos 2652,243 net 105 (11 ms) carte 63 photos + 300 positions
+  1691.278  t0104948 suivi ok score 0.99 pos 2656,244 net 102 (10 ms) carte 63 photos + 300 positions
+  1691.442  t0105112 suivi ok score 1.00 pos 2656,260 net 101 (11 ms) carte 63 photos + 300 positions
+  1691.615  t0105285 suivi ok score 1.00 pos 2656,292 net 97 (10 ms) carte 63 photos + 300 positions
+  1691.775  t0105445 suivi ok score 0.98 pos 2667,323 net 100 (10 ms) carte 63 photos + 300 positions
+  1691.953  t0105623 suivi ok score 0.98 pos 2668,402 net 96 (11 ms) carte 63 photos + 300 positions
+  1692.092  photo 026_0064 à 2668,402 (475 ko, 139 ms)
+  1692.127  t0105797 suivi ok score 0.94 pos 2727,749 net 45 (11 ms) carte 64 photos + 300 positions
+  1692.290  t0105961 suivi ok score 0.99 pos 2799,1339 net 90 (10 ms) carte 64 photos + 300 positions
+  1692.452  t0106122 suivi ok score 1.00 pos 2799,1343 net 101 (9 ms) carte 64 photos + 300 positions
+  1692.636  t0106306 suivi ok score 1.00 pos 2799,1343 net 103 (10 ms) carte 64 photos + 300 positions
+  1692.740  photo 026_0065 à 2799,1343 (501 ko, 135 ms)
+  1692.788  t0106458 suivi ok score 1.00 pos 2799,1355 net 108 (10 ms) carte 65 photos + 300 positions
+  1692.958  t0106629 suivi ok score 0.98 pos 2811,1423 net 93 (11 ms) carte 65 photos + 300 positions
+  1693.145  t0106816 suivi ok score 0.95 pos 2834,1603 net 91 (11 ms) carte 65 photos + 300 positions
+  1693.160  envoyé lame_20261129_123525_eeq2026_0064.jpg (475 ko)
+  1693.171  photo 026_0066 à 2823,1503 (494 ko, 130 ms)
+  1693.298  t0106968 suivi ok score 0.97 pos 2878,1885 net 82 (10 ms) carte 66 photos + 300 positions
+  1693.474  t0107144 suivi ok score 0.98 pos 2906,2108 net 93 (10 ms) carte 66 photos + 300 positions
+  1693.634  t0107305 suivi ok score 0.96 pos 2941,2365 net 87 (11 ms) carte 66 photos + 300 positions
+  1693.654  envoyé lame_20261129_123525_eeq2026_0065.jpg (501 ko)
+  1693.806  t0107476 suivi ok score 0.98 pos 2965,2519 net 103 (10 ms) carte 66 photos + 300 positions
+  1693.980  t0107650 suivi ok score 0.99 pos 2965,2540 net 106 (11 ms) carte 66 photos + 300 positions
+  1694.142  t0107812 suivi ok score 0.96 pos 2989,2672 net 103 (10 ms) carte 66 photos + 300 positions
+  1694.150  envoyé lame_20261129_123525_eeq2026_0066.jpg (494 ko)
+  1694.320  t0107990 suivi ok score 0.96 pos 3001,2790 net 92 (11 ms) carte 66 photos + 300 positions
+  1694.475  t0108145 suivi ok score 1.00 pos 3013,2859 net 102 (10 ms) carte 66 photos + 300 positions
+  1694.645  t0108315 suivi ok score 1.00 pos 3013,2871 net 101 (10 ms) carte 66 photos + 300 positions
+  1694.814  t0108484 suivi ok score 1.00 pos 3013,2875 net 103 (11 ms) carte 66 photos + 300 positions
+  1694.820  photo 026_0067 à 3013,2875 (499 ko, 135 ms)
+  1694.990  t0108660 suivi ok score 1.00 pos 3013,2875 net 104 (11 ms) carte 67 photos + 300 positions
+  1695.161  t0108831 suivi ok score 1.00 pos 3013,2875 net 105 (10 ms) carte 67 photos + 300 positions
+  1695.327  t0108997 suivi ok score 1.00 pos 3013,2875 net 106 (10 ms) carte 67 photos + 300 positions
+  1695.344  envoyé lame_20261129_123525_eeq2026_0067.jpg (499 ko)
+  1695.503  t0109173 suivi ok score 1.00 pos 3013,2875 net 105 (11 ms) carte 67 photos + 300 positions
+  1695.659  t0109330 suivi ok score 1.00 pos 3013,2875 net 105 (11 ms) carte 67 photos + 300 positions
+  1695.826  t0109496 suivi ok score 1.00 pos 3013,2875 net 104 (11 ms) carte 67 photos + 300 positions
+  1696.000  t0109671 suivi ok score 1.00 pos 3013,2875 net 105 (11 ms) carte 67 photos + 300 positions
+  1696.167  t0109837 suivi ok score 1.00 pos 3013,2875 net 104 (11 ms) carte 67 photos + 300 positions
+  1696.325  t0109995 suivi ok score 1.00 pos 3013,2875 net 105 (10 ms) carte 67 photos + 300 positions
+  1696.499  t0110169 suivi ok score 1.00 pos 3013,2875 net 103 (10 ms) carte 67 photos + 300 positions
+  1696.667  t0110337 suivi ok score 1.00 pos 3013,2875 net 102 (10 ms) carte 67 photos + 300 positions
+  1696.829  t0110500 suivi ok score 1.00 pos 3013,2875 net 103 (11 ms) carte 67 photos + 300 positions
+  1697.003  t0110673 suivi ok score 1.00 pos 3013,2875 net 104 (11 ms) carte 67 photos + 300 positions
+  1697.166  t0110837 suivi ok score 1.00 pos 3013,2875 net 104 (11 ms) carte 67 photos + 300 positions
+  1697.332  t0111002 suivi ok score 1.00 pos 3013,2875 net 102 (10 ms) carte 67 photos + 300 positions
+  1697.495  t0111165 suivi ok score 1.00 pos 3013,2875 net 104 (10 ms) carte 67 photos + 300 positions
+  1697.668  t0111339 suivi ok score 0.93 pos 3013,2875 net 101 (11 ms) carte 67 photos + 300 positions
+  1697.830  t0111500 suivi ok score 0.99 pos 3013,2875 net 104 (11 ms) carte 67 photos + 300 positions
+  1697.997  t0111667 suivi ok score 1.00 pos 3013,2875 net 104 (11 ms) carte 67 photos + 300 positions
+  1698.159  t0111829 suivi ok score 0.98 pos 3308,2826 net 67 (10 ms) carte 67 photos + 300 positions
+  1698.336  t0112007 suivi ok score 0.95 pos 3806,2752 net 79 (10 ms) carte 67 photos + 300 positions
+  1698.493  t0112164 suivi ok score 1.00 pos 3885,2747 net 99 (10 ms) carte 67 photos + 300 positions
+  1698.668  t0112338 suivi ok score 0.98 pos 3925,2747 net 103 (9 ms) carte 67 photos + 300 positions
+  1698.829  t0112500 suivi ok score 0.98 pos 4210,2704 net 94 (10 ms) carte 67 photos + 300 positions
+  1698.999  t0112669 suivi ok score 0.98 pos 4497,2657 net 99 (9 ms) carte 67 photos + 300 positions
+  1699.110  photo en mouvement lent (50 % du champ, 35 u/s)
+  1699.167  t0112837 suivi ok score 0.99 pos 4568,2645 net 98 (10 ms) carte 67 photos + 300 positions
+  1699.246  photo 026_0068 à 4535,2656 (486 ko, 136 ms)
+  1699.321  t0112992 suivi ok score 0.98 pos 4653,2640 net 103 (11 ms) carte 68 photos + 300 positions
+  1699.493  t0113163 suivi ok score 0.99 pos 4793,2625 net 93 (10 ms) carte 68 photos + 300 positions
+  1699.660  t0113330 suivi ok score 0.98 pos 4961,2597 net 94 (10 ms) carte 68 photos + 300 positions
+  1699.762  envoyé lame_20261129_123525_eeq2026_0068.jpg (486 ko)
+  1699.822  t0113493 suivi ok score 0.99 pos 5048,2593 net 99 (10 ms) carte 68 photos + 300 positions
+  1699.999  t0113669 suivi ok score 0.99 pos 5131,2577 net 106 (10 ms) carte 68 photos + 300 positions
+  1700.160  t0113830 suivi ok score 0.99 pos 5202,2561 net 99 (10 ms) carte 68 photos + 300 positions
+  1700.333  t0114003 suivi ok score 0.95 pos 5476,2530 net 76 (9 ms) carte 68 photos + 300 positions
+  1700.498  t0114169 suivi ok score 0.99 pos 5751,2498 net 93 (11 ms) carte 68 photos + 300 positions
+  1700.660  t0114330 suivi ok score 0.98 pos 5847,2483 net 95 (10 ms) carte 68 photos + 300 positions
+  1700.834  t0114504 suivi ok score 0.98 pos 6253,2435 net 94 (10 ms) carte 68 photos + 300 positions
+  1700.853  photo en mouvement lent (56 % du champ, 0 u/s)
+  1700.994  photo 026_0069 à 6253,2435 (477 ko, 141 ms)
+  1701.008  t0114679 suivi ok score 0.98 pos 6337,2419 net 101 (11 ms) carte 69 photos + 300 positions
+  1701.174  t0114845 suivi ok score 1.00 pos 6349,2419 net 104 (11 ms) carte 69 photos + 300 positions
+  1701.347  t0115018 suivi ok score 1.00 pos 6349,2419 net 102 (11 ms) carte 69 photos + 300 positions
+  1701.506  t0115176 suivi ok score 0.98 pos 6935,2340 net 94 (10 ms) carte 69 photos + 300 positions
+  1701.561  envoyé lame_20261129_123525_eeq2026_0069.jpg (477 ko)
+  1701.687  t0115357 suivi ok score 1.00 pos 6946,2339 net 102 (9 ms) carte 69 photos + 300 positions
+  1701.842  t0115512 suivi ok score 1.00 pos 6946,2339 net 103 (9 ms) carte 69 photos + 300 positions
+  1701.995  photo 026_0070 à 6946,2339 (487 ko, 152 ms)
+  1702.009  t0115679 suivi ok score 1.00 pos 6946,2339 net 103 (11 ms) carte 70 photos + 300 positions
+  1702.173  t0115844 suivi ok score 0.98 pos 6936,2308 net 103 (11 ms) carte 70 photos + 300 positions
+  1702.344  t0116014 suivi ok score 1.00 pos 6934,2277 net 101 (10 ms) carte 70 photos + 300 positions
+  1702.414  envoyé lame_20261129_123525_eeq2026_0070.jpg (487 ko)
+  1702.512  t0116183 suivi ok score 0.98 pos 6934,2264 net 104 (11 ms) carte 70 photos + 300 positions
+  1702.681  t0116351 suivi ok score 0.96 pos 6902,2036 net 82 (10 ms) carte 70 photos + 300 positions
+  1702.855  t0116526 suivi ok score 0.98 pos 6875,1812 net 95 (10 ms) carte 70 photos + 300 positions
+  1703.015  t0116686 suivi ok score 0.97 pos 6863,1767 net 100 (10 ms) carte 70 photos + 300 positions
+  1703.180  t0116850 suivi ok score 1.00 pos 6839,1606 net 97 (10 ms) carte 70 photos + 300 positions
+  1703.350  t0117020 suivi ok score 0.96 pos 6828,1537 net 90 (10 ms) carte 70 photos + 300 positions
+  1703.518  t0117188 suivi ok score 0.98 pos 6795,1287 net 71 (10 ms) carte 70 photos + 300 positions
+  1703.680  t0117350 suivi ok score 0.99 pos 6771,1128 net 96 (9 ms) carte 70 photos + 300 positions
+  1703.852  t0117522 suivi ok score 0.96 pos 6756,957 net 65 (10 ms) carte 70 photos + 300 positions
+  1704.015  t0117686 suivi ok score 0.99 pos 6695,541 net 82 (11 ms) carte 70 photos + 300 positions
+  1704.182  t0117852 suivi ok score 0.98 pos 6673,384 net 82 (9 ms) carte 70 photos + 300 positions
+  1704.273  photo en mouvement lent (52 % du champ, 13 u/s)
+  1704.358  t0118029 suivi ok score 1.00 pos 6660,256 net 94 (10 ms) carte 70 photos + 300 positions
+  1704.422  photo 026_0071 à 6660,257 (473 ko, 149 ms)
+  1704.519  t0118190 suivi ok score 0.96 pos 6660,223 net 97 (11 ms) carte 71 photos + 300 positions
+  1704.688  t0118358 suivi ok score 0.96 pos 6639,124 net 90 (10 ms) carte 71 photos + 300 positions
+  1704.864  t0118535 suivi ok score 0.99 pos 6636,82 net 99 (11 ms) carte 71 photos + 300 positions
+  1704.872  photo 026_0072 à 6636,100 (472 ko, 138 ms)
+  1705.035  t0118705 suivi ok score 1.00 pos 6624,20 net 98 (10 ms) carte 72 photos + 300 positions
+  1705.208  t0118879 suivi ok score 0.99 pos 6600,-157 net 93 (11 ms) carte 72 photos + 300 positions
+  1705.358  envoyé lame_20261129_123525_eeq2026_0071.jpg (473 ko)
+  1705.375  t0119045 suivi ok score 0.98 pos 6600,-172 net 102 (10 ms) carte 72 photos + 300 positions
+  1705.543  t0119213 suivi ok score 1.00 pos 6600,-189 net 103 (10 ms) carte 72 photos + 300 positions
+  1705.654  photo 026_0073 à 6600,-189 (480 ko, 125 ms)
+  1705.711  t0119381 suivi ok score 1.00 pos 6600,-189 net 107 (11 ms) carte 73 photos + 300 positions
+  1705.870  t0119540 suivi ok score 1.00 pos 6600,-189 net 104 (10 ms) carte 73 photos + 300 positions
+  1706.048  t0119719 suivi ok score 1.00 pos 6600,-189 net 94 (11 ms) carte 73 photos + 300 positions
+  1706.209  t0119879 suivi ok score 1.00 pos 6600,-174 net 92 (10 ms) carte 73 photos + 300 positions
+  1706.262  envoyé lame_20261129_123525_eeq2026_0072.jpg (472 ko)
+  1706.387  t0120057 suivi ok score 0.95 pos 6538,-141 net 83 (11 ms) carte 73 photos + 300 positions
+  1706.552  t0120223 suivi ok score 0.95 pos 6301,-109 net 93 (10 ms) carte 73 photos + 300 positions
+  1706.715  t0120386 suivi ok score 0.99 pos 6062,-61 net 91 (10 ms) carte 73 photos + 300 positions
+  1706.773  envoyé lame_20261129_123525_eeq2026_0073.jpg (480 ko)
+  1706.883  t0120553 suivi ok score 0.99 pos 5930,-45 net 97 (9 ms) carte 73 photos + 300 positions
+  1707.044  t0120714 suivi ok score 1.00 pos 5883,-29 net 102 (10 ms) carte 73 photos + 300 positions
+  1707.217  t0120888 suivi ok score 0.94 pos 5775,-15 net 80 (10 ms) carte 73 photos + 300 positions
+  1707.286  photo 026_0074 à 5846,-29 (455 ko, 128 ms)
+  1707.369  t0121040 suivi ok score 0.97 pos 5452,45 net 81 (10 ms) carte 74 photos + 300 positions
+  1707.532  t0121202 suivi ok score 0.98 pos 5069,125 net 80 (9 ms) carte 74 photos + 300 positions
+  1707.707  t0121377 suivi ok score 1.00 pos 5022,130 net 99 (9 ms) carte 74 photos + 300 positions
+  1707.880  t0121550 suivi ok score 0.99 pos 4999,130 net 103 (9 ms) carte 74 photos + 300 positions
+  1707.984  envoyé lame_20261129_123525_eeq2026_0074.jpg (455 ko)
+  1708.034  t0121704 suivi ok score 1.00 pos 4986,130 net 103 (10 ms) carte 74 photos + 300 positions
+  1708.053  photo 026_0075 à 4998,130 (479 ko, 143 ms)
+  1708.211  t0121881 suivi ok score 1.00 pos 4998,130 net 100 (11 ms) carte 75 photos + 300 positions
+  1708.374  t0122045 suivi ok score 1.00 pos 4998,130 net 101 (11 ms) carte 75 photos + 300 positions
+  1708.554  t0122224 suivi ok score 1.00 pos 4986,130 net 101 (11 ms) carte 75 photos + 300 positions
+  1708.564  envoyé lame_20261129_123525_eeq2026_0075.jpg (479 ko)
+  1708.710  t0122380 suivi ok score 1.00 pos 4986,114 net 101 (10 ms) carte 75 photos + 300 positions
+  1708.887  t0122558 suivi ok score 1.00 pos 4986,114 net 102 (11 ms) carte 75 photos + 300 positions
+  1709.049  t0122720 suivi ok score 0.97 pos 4941,-204 net 79 (10 ms) carte 75 photos + 300 positions
+  1709.216  t0122886 suivi ok score 0.96 pos 4854,-907 net 81 (10 ms) carte 75 photos + 300 positions
+  1709.376  t0123046 suivi ok score 1.00 pos 4843,-922 net 100 (9 ms) carte 75 photos + 300 positions
+  1709.547  t0123218 suivi ok score 1.00 pos 4843,-922 net 100 (10 ms) carte 75 photos + 300 positions
+  1709.718  photo 026_0076 à 4851,-922 (486 ko, 140 ms)
+  1709.725  t0123396 suivi ok score 1.00 pos 4853,-922 net 101 (11 ms) carte 76 photos + 300 positions
+  1709.889  t0123559 suivi ok score 1.00 pos 4853,-922 net 96 (10 ms) carte 76 photos + 300 positions
+  1710.052  t0123722 suivi ok score 1.00 pos 4853,-922 net 94 (11 ms) carte 76 photos + 300 positions
+  1710.228  t0123898 suivi ok score 0.95 pos 4805,-894 net 83 (11 ms) carte 76 photos + 300 positions
+  1710.232  envoyé lame_20261129_123525_eeq2026_0076.jpg (486 ko)
+  1710.397  t0124067 suivi ok score 0.96 pos 4396,-791 net 71 (9 ms) carte 76 photos + 300 positions
+  1710.571  t0124241 suivi ok score 0.95 pos 3870,-672 net 74 (9 ms) carte 76 photos + 300 positions
+  1710.742  t0124412 suivi ok score 0.98 pos 3543,-604 net 90 (10 ms) carte 76 photos + 300 positions
+  1710.903  t0124574 suivi ok score 0.99 pos 3435,-572 net 92 (10 ms) carte 76 photos + 300 positions
+  1711.065  t0124735 suivi ok score 0.97 pos 3291,-540 net 91 (9 ms) carte 76 photos + 300 positions
+  1711.162  photo en mouvement lent (55 % du champ, 24 u/s)
+  1711.247  t0124917 suivi ok score 1.00 pos 3184,-508 net 96 (10 ms) carte 76 photos + 300 positions
+  1711.315  photo 026_0077 à 3193,-508 (490 ko, 152 ms)
+  1711.409  t0125079 suivi ok score 0.97 pos 3067,-461 net 83 (10 ms) carte 77 photos + 300 positions
+  1711.580  t0125250 suivi ok score 1.00 pos 3011,-460 net 96 (10 ms) carte 77 photos + 300 positions
+  1711.742  t0125412 suivi ok score 0.98 pos 2945,-430 net 94 (10 ms) carte 77 photos + 300 positions
+  1711.865  envoyé lame_20261129_123525_eeq2026_0077.jpg (490 ko)
+  1711.912  t0125583 suivi ok score 0.98 pos 2819,-401 net 89 (11 ms) carte 77 photos + 300 positions
+  1711.931  photo 026_0078 à 2920,-428 (477 ko, 143 ms)
+  1712.075  t0125745 suivi ok score 0.98 pos 2710,-369 net 90 (10 ms) carte 78 photos + 300 positions
+  1712.245  t0125915 suivi ok score 0.99 pos 2614,-349 net 91 (10 ms) carte 78 photos + 300 positions
+  1712.409  t0126080 suivi ok score 1.00 pos 2603,-349 net 98 (10 ms) carte 78 photos + 300 positions
+  1712.436  envoyé lame_20261129_123525_eeq2026_0078.jpg (477 ko)
+  1712.586  t0126256 suivi ok score 1.00 pos 2603,-349 net 98 (10 ms) carte 78 photos + 300 positions
+  1712.631  photo 026_0079 à 2603,-349 (491 ko, 147 ms)
+  1712.735  t0126405 suivi ok score 1.00 pos 2603,-349 net 101 (10 ms) carte 79 photos + 300 positions
+  1712.906  t0126576 suivi ok score 0.99 pos 2603,-365 net 96 (11 ms) carte 79 photos + 300 positions
+  1713.077  t0126747 suivi ok score 1.00 pos 2603,-365 net 100 (10 ms) carte 79 photos + 300 positions
+  1713.252  t0126922 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1713.359  envoyé lame_20261129_123525_eeq2026_0079.jpg (491 ko)
+  1713.417  t0127088 suivi ok score 0.99 pos 2603,-365 net 100 (11 ms) carte 79 photos + 300 positions
+  1713.585  t0127255 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1713.757  t0127427 suivi ok score 0.98 pos 2603,-365 net 98 (10 ms) carte 79 photos + 300 positions
+  1713.916  t0127586 suivi ok score 1.00 pos 2603,-365 net 100 (10 ms) carte 79 photos + 300 positions
+  1714.084  t0127754 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1714.259  t0127929 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1714.417  t0128087 suivi ok score 1.00 pos 2603,-365 net 102 (11 ms) carte 79 photos + 300 positions
+  1714.586  t0128256 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1714.750  t0128420 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1714.924  t0128594 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1715.084  t0128754 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1715.252  t0128922 suivi ok score 0.98 pos 2603,-365 net 99 (10 ms) carte 79 photos + 300 positions
+  1715.418  t0129088 suivi ok score 0.98 pos 2603,-365 net 100 (10 ms) carte 79 photos + 300 positions
+  1715.580  t0129250 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1715.757  t0129427 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1715.916  t0129586 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1716.087  t0129758 suivi ok score 1.00 pos 2603,-365 net 101 (13 ms) carte 79 photos + 300 positions
+  1716.254  t0129925 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1716.414  t0130084 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1716.588  t0130259 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1716.754  t0130424 suivi ok score 1.00 pos 2603,-365 net 100 (10 ms) carte 79 photos + 300 positions
+  1716.928  t0130598 suivi ok score 1.00 pos 2603,-365 net 100 (11 ms) carte 79 photos + 300 positions
+  1717.084  t0130755 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1717.256  t0130926 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1717.418  t0131088 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1717.591  t0131262 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1717.759  t0131429 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1717.915  t0131585 suivi ok score 1.00 pos 2603,-365 net 102 (11 ms) carte 79 photos + 300 positions
+  1718.094  t0131764 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1718.251  t0131921 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1718.428  t0132098 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1718.585  t0132255 suivi ok score 1.00 pos 2603,-365 net 102 (10 ms) carte 79 photos + 300 positions
+  1718.754  t0132424 suivi ok score 1.00 pos 2603,-365 net 102 (10 ms) carte 79 photos + 300 positions
+  1718.918  t0132588 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1719.086  t0132756 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1719.251  t0132921 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1719.415  t0133085 suivi ok score 0.96 pos 2603,-365 net 97 (10 ms) carte 79 photos + 300 positions
+  1719.587  t0133258 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1719.759  t0133429 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1719.922  t0133593 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1720.086  t0133756 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1720.251  t0133922 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1720.419  t0134089 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1720.584  t0134255 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1720.754  t0134424 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1720.916  t0134587 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1721.088  t0134758 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1721.252  t0134922 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1721.426  t0135096 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1721.589  t0135259 suivi ok score 1.00 pos 2603,-365 net 101 (13 ms) carte 79 photos + 300 positions
+  1721.750  t0135420 suivi ok score 1.00 pos 2603,-365 net 100 (10 ms) carte 79 photos + 300 positions
+  1721.921  t0135591 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1722.085  t0135755 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1722.262  t0135932 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1722.435  t0136105 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1722.588  t0136258 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1722.765  t0136435 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1722.931  t0136601 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1723.087  t0136757 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1723.253  t0136923 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1723.425  t0137095 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1723.582  t0137252 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1723.767  t0137437 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1723.922  t0137592 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1724.091  t0137761 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1724.261  t0137931 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1724.421  t0138091 suivi ok score 1.00 pos 2603,-365 net 102 (10 ms) carte 79 photos + 300 positions
+  1724.585  t0138255 suivi ok score 1.00 pos 2603,-365 net 102 (11 ms) carte 79 photos + 300 positions
+  1724.756  t0138426 suivi ok score 1.00 pos 2603,-365 net 102 (10 ms) carte 79 photos + 300 positions
+  1724.920  t0138591 suivi ok score 1.00 pos 2603,-365 net 102 (11 ms) carte 79 photos + 300 positions
+  1725.086  t0138756 suivi ok score 1.00 pos 2603,-365 net 102 (11 ms) carte 79 photos + 300 positions
+  1725.255  t0138926 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1725.427  t0139097 suivi ok score 1.00 pos 2603,-365 net 102 (11 ms) carte 79 photos + 300 positions
+  1725.588  t0139259 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1725.761  t0139431 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1725.924  t0139594 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1726.088  t0139758 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1726.257  t0139927 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1726.421  t0140091 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1726.590  t0140261 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1726.756  t0140426 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1726.922  t0140592 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1727.096  t0140767 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1727.253  t0140924 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1727.426  t0141097 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1727.591  t0141261 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1727.749  t0141419 suivi ok score 1.00 pos 2603,-365 net 102 (10 ms) carte 79 photos + 300 positions
+  1727.919  t0141589 suivi ok score 1.00 pos 2603,-365 net 102 (10 ms) carte 79 photos + 300 positions
+  1728.089  t0141760 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1728.253  t0141923 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1728.425  t0142095 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1728.586  t0142256 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1728.754  t0142424 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1728.919  t0142589 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1729.090  t0142761 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1729.266  t0142936 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1729.424  t0143094 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1729.587  t0143257 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1729.754  t0143424 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1729.920  t0143590 suivi ok score 1.00 pos 2603,-365 net 102 (11 ms) carte 79 photos + 300 positions
+  1730.090  t0143760 suivi ok score 1.00 pos 2603,-365 net 102 (10 ms) carte 79 photos + 300 positions
+  1730.256  t0143926 suivi ok score 1.00 pos 2603,-365 net 102 (10 ms) carte 79 photos + 300 positions
+  1730.425  t0144096 suivi ok score 1.00 pos 2603,-365 net 102 (11 ms) carte 79 photos + 300 positions
+  1730.586  t0144256 suivi ok score 1.00 pos 2603,-365 net 102 (10 ms) carte 79 photos + 300 positions
+  1730.753  t0144423 suivi ok score 1.00 pos 2603,-365 net 102 (10 ms) carte 79 photos + 300 positions
+  1730.921  t0144591 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1731.101  t0144771 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1731.256  t0144926 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1731.419  t0145089 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1731.592  t0145262 suivi ok score 0.98 pos 2614,-365 net 102 (10 ms) carte 79 photos + 300 positions
+  1731.755  t0145426 suivi ok score 0.99 pos 2603,-365 net 100 (11 ms) carte 79 photos + 300 positions
+  1731.925  t0145595 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1732.088  t0145758 suivi ok score 1.00 pos 2603,-365 net 102 (10 ms) carte 79 photos + 300 positions
+  1732.258  t0145928 suivi ok score 1.00 pos 2603,-365 net 102 (10 ms) carte 79 photos + 300 positions
+  1732.432  t0146102 suivi ok score 1.00 pos 2603,-365 net 102 (11 ms) carte 79 photos + 300 positions
+  1732.589  t0146259 suivi ok score 1.00 pos 2603,-365 net 102 (11 ms) carte 79 photos + 300 positions
+  1732.756  t0146426 suivi ok score 1.00 pos 2603,-365 net 102 (11 ms) carte 79 photos + 300 positions
+  1732.928  t0146598 suivi ok score 1.00 pos 2603,-365 net 102 (11 ms) carte 79 photos + 300 positions
+  1733.090  t0146760 suivi ok score 1.00 pos 2603,-365 net 102 (11 ms) carte 79 photos + 300 positions
+  1733.253  t0146923 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1733.425  t0147095 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1733.585  t0147255 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1733.757  t0147428 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1733.934  t0147604 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1734.087  t0147757 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1734.260  t0147931 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1734.421  t0148091 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1734.600  t0148270 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1734.755  t0148426 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1734.927  t0148598 suivi ok score 1.00 pos 2603,-365 net 102 (11 ms) carte 79 photos + 300 positions
+  1735.091  t0148761 suivi ok score 1.00 pos 2603,-365 net 102 (10 ms) carte 79 photos + 300 positions
+  1735.286  t0148956 suivi ok score 0.99 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1735.464  t0149134 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1735.622  t0149293 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1735.786  t0149457 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1735.966  t0149636 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1736.131  t0149801 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1736.289  t0149960 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1736.467  t0150137 suivi ok score 1.00 pos 2603,-365 net 102 (11 ms) carte 79 photos + 300 positions
+  1736.629  t0150300 suivi ok score 1.00 pos 2603,-365 net 101 (11 ms) carte 79 photos + 300 positions
+  1736.789  t0150459 suivi ok score 1.00 pos 2603,-365 net 101 (10 ms) carte 79 photos + 300 positions
+  1736.969  t0150639 suivi ok score 1.00 pos 2603,-365 net 102 (11 ms) carte 79 photos + 300 positions
+  1737.122  t0150793 suivi ok score 1.00 pos 2603,-364 net 98 (11 ms) carte 79 photos + 300 positions
+  1737.284  t0150954 suivi ok score 0.75 pos 2409,-300 net 59 (10 ms) carte 79 photos + 300 positions
+  1737.349  photo en mouvement lent (57 % du champ, 0 u/s)
+  1737.463  t0151134 suivi ok score 0.54 pos 2929,-63 net 395 (10 ms) carte 79 photos + 300 positions
+  1737.499  photo 026_0080 à 861,-63 (322 ko, 150 ms)
+  1737.683  t0151354 suivi lost score 0.12 pos 2929,-63 net 344 (38 ms) carte 80 photos + 300 positions
+  1738.367  t0152038 suivi ok score 0.37 pos 3120,-63 net 265 (10 ms) carte 80 photos + 300 positions
+  1738.379  photo en mouvement lent (74 % du champ, 0 u/s)
+  1738.379  ATTENTION pas trop grand (74 % du champ) : recouvrement insuffisant
+  1738.392  envoyé lame_20261129_123525_eeq2026_0080.jpg (322 ko)
+  1738.497  photo 026_0081 à 3120,-63 (292 ko, 118 ms)
+  1738.539  t0152209 suivi ok score 1.00 pos 3120,-63 net 261 (10 ms) carte 81 photos + 300 positions
+  1738.716  t0152387 suivi ok score 1.00 pos 3120,-63 net 261 (10 ms) carte 81 photos + 300 positions
+  1738.873  t0152543 suivi ok score 1.00 pos 3120,-63 net 265 (10 ms) carte 81 photos + 300 positions
+  1738.877  envoyé lame_20261129_123525_eeq2026_0081.jpg (292 ko)
+  1739.058  t0152729 suivi ok score 1.00 pos 3120,-63 net 255 (11 ms) carte 81 photos + 300 positions
+  1739.224  t0152895 suivi ok score 1.00 pos 3120,-63 net 263 (10 ms) carte 81 photos + 300 positions
+  1739.383  t0153054 suivi ok score 1.00 pos 3120,-63 net 256 (10 ms) carte 81 photos + 300 positions
+  1739.556  t0153227 suivi ok score 1.00 pos 3120,-63 net 257 (10 ms) carte 81 photos + 300 positions
+  1739.722  t0153393 suivi ok score 1.00 pos 3120,-63 net 266 (10 ms) carte 81 photos + 300 positions
+  1739.893  t0153563 suivi ok score 1.00 pos 3120,-63 net 257 (10 ms) carte 81 photos + 300 positions
+  1740.049  t0153720 suivi ok score 1.00 pos 3120,-63 net 258 (11 ms) carte 81 photos + 300 positions
+  1740.225  t0153896 suivi ok score 1.00 pos 3120,-63 net 259 (11 ms) carte 81 photos + 300 positions
+  1740.394  t0154065 suivi ok score 1.00 pos 3120,-63 net 259 (11 ms) carte 81 photos + 300 positions
+  1740.558  t0154229 suivi ok score 1.00 pos 3120,-63 net 259 (10 ms) carte 81 photos + 300 positions
+  1740.727  t0154398 suivi ok score 1.00 pos 3120,-63 net 261 (10 ms) carte 81 photos + 300 positions
+  1740.887  t0154558 suivi ok score 1.00 pos 3120,-63 net 258 (11 ms) carte 81 photos + 300 positions
+  1741.050  t0154721 suivi ok score 1.00 pos 3120,-63 net 259 (11 ms) carte 81 photos + 300 positions
+  1741.225  t0154895 suivi ok score 1.00 pos 3120,-63 net 260 (10 ms) carte 81 photos + 300 positions
+  1741.391  t0155062 suivi ok score 1.00 pos 3104,-47 net 262 (11 ms) carte 81 photos + 300 positions
+  1741.550  t0155221 suivi ok score 1.00 pos 3099,-47 net 260 (11 ms) carte 81 photos + 300 positions
+  1741.722  t0155393 suivi ok score 1.00 pos 3096,-47 net 259 (11 ms) carte 81 photos + 300 positions
+  1741.890  t0155561 suivi ok score 1.00 pos 3096,-47 net 254 (11 ms) carte 81 photos + 300 positions
+  1742.052  t0155723 suivi ok score 1.00 pos 3096,-47 net 262 (11 ms) carte 81 photos + 300 positions
+  1742.219  t0155890 suivi ok score 1.00 pos 3096,-47 net 261 (11 ms) carte 81 photos + 300 positions
+  1742.389  t0156059 suivi ok score 1.00 pos 3096,-47 net 269 (10 ms) carte 81 photos + 300 positions
+  1742.562  t0156233 suivi ok score 1.00 pos 3096,-47 net 261 (11 ms) carte 81 photos + 300 positions
+  1742.721  t0156392 suivi ok score 1.00 pos 3096,-47 net 259 (10 ms) carte 81 photos + 300 positions
+  1742.895  t0156566 suivi ok score 1.00 pos 3096,-47 net 261 (11 ms) carte 81 photos + 300 positions
+  1743.055  t0156726 suivi ok score 1.00 pos 3096,-47 net 260 (10 ms) carte 81 photos + 300 positions
+  1743.219  t0156890 suivi ok score 1.00 pos 3096,-47 net 262 (11 ms) carte 81 photos + 300 positions
+  1743.388  t0157059 suivi ok score 1.00 pos 3096,-47 net 262 (10 ms) carte 81 photos + 300 positions
+  1743.554  t0157225 suivi ok score 1.00 pos 3096,-47 net 257 (11 ms) carte 81 photos + 300 positions
+  1743.722  t0157392 suivi ok score 1.00 pos 3096,-47 net 262 (10 ms) carte 81 photos + 300 positions
+  1743.893  t0157564 suivi ok score 1.00 pos 3096,-47 net 268 (11 ms) carte 81 photos + 300 positions
+  1744.052  t0157723 suivi ok score 1.00 pos 3096,-47 net 256 (11 ms) carte 81 photos + 300 positions
+  1744.226  t0157897 suivi ok score 1.00 pos 3096,-47 net 261 (10 ms) carte 81 photos + 300 positions
+  1744.389  t0158060 suivi ok score 1.00 pos 3096,-47 net 263 (10 ms) carte 81 photos + 300 positions
+  1744.557  t0158228 suivi ok score 1.00 pos 3096,-47 net 263 (11 ms) carte 81 photos + 300 positions
+  1744.722  t0158393 suivi ok score 1.00 pos 3096,-47 net 259 (10 ms) carte 81 photos + 300 positions
+  1744.885  t0158556 suivi ok score 1.00 pos 3096,-47 net 255 (11 ms) carte 81 photos + 300 positions
+  1745.063  t0158733 suivi ok score 1.00 pos 3096,-47 net 254 (14 ms) carte 81 photos + 300 positions
+  1745.221  t0158892 suivi ok score 1.00 pos 3095,-47 net 260 (11 ms) carte 81 photos + 300 positions
+  1745.393  t0159064 suivi ok score 1.00 pos 3096,-47 net 262 (11 ms) carte 81 photos + 300 positions
+  1745.557  t0159228 suivi ok score 1.00 pos 3088,-47 net 262 (11 ms) carte 81 photos + 300 positions
+  1745.726  t0159397 suivi ok score 1.00 pos 3096,-47 net 260 (10 ms) carte 81 photos + 300 positions
+  1745.892  t0159563 suivi ok score 1.00 pos 3093,-47 net 261 (11 ms) carte 81 photos + 300 positions
+  1746.085  t0159755 suivi ok score 1.00 pos 3087,-47 net 261 (11 ms) carte 81 photos + 300 positions
+  1746.259  t0159930 suivi ok score 1.00 pos 3095,-47 net 265 (11 ms) carte 81 photos + 300 positions
+  1746.420  t0160091 suivi ok score 1.00 pos 3093,-47 net 260 (11 ms) carte 81 photos + 300 positions
+  1746.593  t0160264 suivi ok score 1.00 pos 3084,-47 net 259 (12 ms) carte 81 photos + 300 positions
+  1746.751  t0160422 suivi ok score 1.00 pos 3096,-47 net 261 (11 ms) carte 81 photos + 300 positions
+  1746.919  t0160590 suivi ok score 1.00 pos 3095,-46 net 264 (12 ms) carte 81 photos + 300 positions
+  1747.093  t0160764 suivi ok score 1.00 pos 3086,-46 net 255 (12 ms) carte 81 photos + 300 positions
+  1747.268  t0160939 suivi ok score 1.00 pos 3092,-47 net 259 (11 ms) carte 81 photos + 300 positions
+  1747.440  t0161111 suivi ok score 1.00 pos 3085,-47 net 260 (11 ms) carte 81 photos + 300 positions
+  1747.603  t0161274 suivi ok score 1.00 pos 3096,-36 net 260 (11 ms) carte 81 photos + 300 positions
+  1747.612  changement d'objectif vers x10 : début à 161284 ms, position 3096,-36 (ok)
+  1770.523  réglages appliqués : zoom 1.0 (recadrage), AF/AE auto, EV 0
+  1814.219  verrouillage (anti) : focus infini, pose 10.0 ms, ISO 14, WB figée
+  1814.455  réglages appliqués : zoom 1.0 (recadrage), AF/AE verrouillés, EV 0
+  1843.324  objectif x10 : reprise à 256996 ms (calibration absente) ; profondeur non ; pose 10.0 ms, ISO 50
+  1843.341  masque oculaire : 100 % du cadre utile (p95 247)
+  1843.477  t0257147 suivi ok score 1.00 pos 0,0 net 145 (10 ms) carte 0 photos + 3 positions
+  1843.654  t0257324 suivi ok score 1.00 pos 0,0 net 146 (10 ms) carte 0 photos + 7 positions
+  1843.831  t0257502 suivi ok score 1.00 pos 0,0 net 148 (11 ms) carte 0 photos + 10 positions
+  1843.863  patron 2x2 champs posé autour du détail (-1530,-2040)
+  1843.863  photo 026_0082 à 0,0 (550 ko, 130 ms)
+  1843.993  t0257663 suivi ok score 1.00 pos 0,0 net 147 (14 ms) carte 1 photos + 13 positions
+  1844.151  t0257821 suivi ok score 0.99 pos 0,0 net 145 (10 ms) carte 1 photos + 17 positions
+  1844.332  t0258002 suivi ok score 1.00 pos 0,0 net 146 (11 ms) carte 1 photos + 20 positions
+  1844.493  t0258163 suivi ok score 1.00 pos 0,0 net 147 (10 ms) carte 1 photos + 23 positions
+  1844.669  t0258339 suivi ok score 1.00 pos 0,0 net 146 (11 ms) carte 1 photos + 27 positions
+  1844.839  t0258509 suivi ok score 1.00 pos 0,0 net 147 (11 ms) carte 1 photos + 30 positions
+  1845.001  envoyé lame_20261129_123525_eeq2026_0082.jpg (550 ko)
+  1845.001  t0258672 suivi ok score 1.00 pos 0,0 net 147 (11 ms) carte 1 photos + 33 positions
+  1845.166  t0258836 suivi ok score 1.00 pos 0,0 net 147 (10 ms) carte 1 photos + 37 positions
+  1845.377  t0259047 suivi ok score 1.00 pos 0,0 net 146 (11 ms) carte 1 photos + 40 positions
+  1845.532  t0259203 suivi ok score 1.00 pos 0,0 net 147 (11 ms) carte 1 photos + 43 positions
+  1845.699  t0259369 suivi ok score 1.00 pos 0,0 net 147 (10 ms) carte 1 photos + 47 positions
+  1845.869  t0259540 suivi ok score 1.00 pos 0,0 net 147 (11 ms) carte 1 photos + 50 positions
+  1846.049  t0259719 suivi ok score 1.00 pos 0,0 net 146 (11 ms) carte 1 photos + 53 positions
+  1846.203  t0259873 suivi ok score 1.00 pos 0,0 net 146 (11 ms) carte 1 photos + 57 positions
+  1846.365  t0260035 suivi ok score 1.00 pos 0,0 net 146 (11 ms) carte 1 photos + 60 positions
+  1846.540  t0260210 suivi ok score 1.00 pos 0,0 net 147 (11 ms) carte 1 photos + 63 positions
+  1846.699  t0260369 suivi ok score 1.00 pos 0,0 net 147 (11 ms) carte 1 photos + 67 positions
+  1846.875  t0260545 suivi ok score 1.00 pos 0,0 net 147 (10 ms) carte 1 photos + 70 positions
+  1847.033  t0260702 suivi ok score 1.00 pos 0,0 net 146 (11 ms) carte 1 photos + 73 positions
+  1847.197  t0260867 suivi ok score 1.00 pos 0,0 net 146 (10 ms) carte 1 photos + 77 positions
+  1847.372  t0261042 suivi ok score 1.00 pos 0,0 net 147 (11 ms) carte 1 photos + 80 positions
+  1847.542  t0261212 suivi ok score 1.00 pos 0,0 net 146 (11 ms) carte 1 photos + 83 positions
+  1847.701  t0261371 suivi ok score 0.97 pos -20,-96 net 139 (11 ms) carte 1 photos + 87 positions
+  1847.867  t0261537 suivi ok score 1.00 pos -24,-127 net 150 (10 ms) carte 1 photos + 90 positions
+  1848.033  t0261703 suivi ok score 1.00 pos -24,-143 net 155 (10 ms) carte 1 photos + 93 positions
+  1848.200  t0261870 suivi ok score 1.00 pos -24,-128 net 153 (10 ms) carte 1 photos + 97 positions
+  1848.360  t0262031 suivi ok score 0.98 pos -36,-222 net 136 (11 ms) carte 1 photos + 100 positions
+  1848.392  photo 026_0083 à -24,-161 (530 ko, 127 ms)
+  1848.529  t0262199 suivi ok score 0.97 pos -36,-271 net 132 (10 ms) carte 2 photos + 103 positions
+  1848.721  t0262391 suivi ok score 0.93 pos -48,-351 net 132 (10 ms) carte 2 photos + 107 positions
+  1848.756  photo 026_0084 à -47,-318 (525 ko, 128 ms)
+  1848.876  t0262546 suivi ok score 0.97 pos -60,-446 net 137 (10 ms) carte 3 photos + 110 positions
+  1849.058  t0262728 suivi ok score 1.00 pos -72,-478 net 145 (10 ms) carte 3 photos + 113 positions
+  1849.089  photo 026_0085 à -72,-477 (542 ko, 132 ms)
+  1849.202  t0262872 suivi ok score 0.99 pos -72,-492 net 136 (10 ms) carte 4 photos + 117 positions
+  1849.378  t0263049 suivi ok score 0.98 pos -84,-589 net 135 (11 ms) carte 4 photos + 120 positions
+  1849.554  t0263225 suivi ok score 1.00 pos -96,-621 net 130 (11 ms) carte 4 photos + 123 positions
+  1849.577  envoyé lame_20261129_123525_eeq2026_0083.jpg (530 ko)
+  1849.712  t0263382 suivi ok score 0.93 pos -106,-717 net 131 (10 ms) carte 4 photos + 127 positions
+  1849.740  photo 026_0086 à -96,-636 (519 ko, 148 ms)
+  1849.883  t0263553 suivi ok score 0.93 pos -119,-796 net 127 (10 ms) carte 5 photos + 130 positions
+  1850.050  t0263720 suivi ok score 0.93 pos -131,-890 net 131 (10 ms) carte 5 photos + 133 positions
+  1850.230  t0263900 suivi ok score 0.94 pos -143,-993 net 130 (11 ms) carte 5 photos + 137 positions
+  1850.238  photo 026_0087 à -131,-925 (530 ko, 148 ms)
+  1850.322  envoyé lame_20261129_123525_eeq2026_0084.jpg (525 ko)
+  1850.404  t0264074 suivi ok score 0.96 pos -155,-1088 net 125 (10 ms) carte 6 photos + 140 positions
+  1850.522  photo 026_0088 à -155,-1083 (522 ko, 148 ms)
+  1850.554  t0264224 suivi ok score 0.93 pos -167,-1200 net 137 (10 ms) carte 7 photos + 143 positions
+  1850.727  t0264397 suivi ok score 0.96 pos -179,-1280 net 138 (11 ms) carte 7 photos + 147 positions
+  1850.820  photo 026_0089 à -179,-1242 (525 ko, 141 ms)
+  1850.894  t0264564 suivi ok score 0.98 pos -191,-1378 net 126 (10 ms) carte 8 photos + 150 positions
+  1851.061  t0264731 suivi ok score 0.93 pos -214,-1468 net 134 (10 ms) carte 8 photos + 153 positions
+  1851.070  photo 026_0090 à -203,-1405 (520 ko, 135 ms)
+  1851.097  envoyé lame_20261129_123525_eeq2026_0085.jpg (542 ko)
+  1851.219  t0264889 suivi ok score 0.92 pos -215,-1531 net 127 (11 ms) carte 9 photos + 157 positions
+  1851.396  t0265066 suivi ok score 0.94 pos -227,-1582 net 134 (10 ms) carte 9 photos + 160 positions
+  1851.439  photo 026_0091 à -227,-1563 (532 ko, 146 ms)
+  1851.559  t0265229 suivi ok score 0.98 pos -238,-1614 net 137 (10 ms) carte 10 photos + 163 positions
+  1851.670  envoyé lame_20261129_123525_eeq2026_0086.jpg (519 ko)
+  1851.729  t0265399 suivi ok score 0.94 pos -239,-1673 net 138 (11 ms) carte 10 photos + 167 positions
+  1851.889  t0265559 suivi ok score 0.96 pos -251,-1741 net 134 (11 ms) carte 10 photos + 170 positions
+  1851.986  photo 026_0092 à -251,-1726 (524 ko, 138 ms)
+  1852.054  t0265725 suivi ok score 0.97 pos -263,-1843 net 133 (11 ms) carte 11 photos + 173 positions
+  1852.230  t0265900 suivi ok score 0.95 pos -274,-1939 net 139 (10 ms) carte 11 photos + 177 positions
+  1852.269  photo 026_0093 à -274,-1892 (524 ko, 148 ms)
+  1852.395  t0266065 suivi ok score 0.99 pos -286,-1986 net 141 (10 ms) carte 12 photos + 180 positions
+  1852.398  envoyé lame_20261129_123525_eeq2026_0087.jpg (530 ko)
+  1852.565  t0266235 suivi ok score 0.96 pos -297,-2034 net 137 (10 ms) carte 12 photos + 183 positions
+  1852.735  photo 026_0094 à -298,-2053 (489 ko, 143 ms)
+  1852.741  t0266411 suivi ok score 0.93 pos -310,-2195 net 136 (11 ms) carte 13 photos + 187 positions
+  1852.903  t0266573 suivi ok score 0.99 pos -322,-2226 net 137 (10 ms) carte 13 photos + 190 positions
+  1852.908  envoyé lame_20261129_123525_eeq2026_0088.jpg (522 ko)
+  1853.083  t0266753 suivi ok score 1.00 pos -322,-2242 net 141 (11 ms) carte 13 photos + 193 positions
+  1853.201  photo 026_0095 à -322,-2242 (521 ko, 138 ms)
+  1853.239  t0266909 suivi ok score 1.00 pos -322,-2290 net 133 (10 ms) carte 14 photos + 197 positions
+  1853.409  t0267080 suivi ok score 1.00 pos -322,-2290 net 135 (11 ms) carte 14 photos + 200 positions
+  1853.423  envoyé lame_20261129_123525_eeq2026_0089.jpg (525 ko)
+  1853.581  t0267251 suivi ok score 1.00 pos -322,-2290 net 136 (11 ms) carte 14 photos + 203 positions
+  1853.750  t0267421 suivi ok score 1.00 pos -322,-2290 net 135 (11 ms) carte 14 photos + 207 positions
+  1853.919  t0267589 suivi ok score 1.00 pos -322,-2279 net 136 (10 ms) carte 14 photos + 210 positions
+  1853.924  envoyé lame_20261129_123525_eeq2026_0090.jpg (520 ko)
+  1854.083  t0267753 suivi ok score 1.00 pos -322,-2274 net 136 (10 ms) carte 14 photos + 213 positions
+  1854.259  t0267929 suivi ok score 1.00 pos -322,-2274 net 137 (10 ms) carte 14 photos + 217 positions
+  1854.414  t0268085 suivi ok score 1.00 pos -322,-2274 net 138 (11 ms) carte 14 photos + 220 positions
+  1854.462  envoyé lame_20261129_123525_eeq2026_0091.jpg (532 ko)
+  1854.588  t0268258 suivi ok score 0.95 pos -477,-2194 net 122 (10 ms) carte 14 photos + 223 positions
+  1854.750  t0268420 suivi ok score 0.91 pos -717,-2115 net 133 (10 ms) carte 14 photos + 227 positions
+  1854.926  t0268596 suivi ok score 0.99 pos -788,-2083 net 137 (10 ms) carte 14 photos + 230 positions
+  1855.014  envoyé lame_20261129_123525_eeq2026_0092.jpg (524 ko)
+  1855.086  t0268756 suivi ok score 1.00 pos -812,-2083 net 144 (10 ms) carte 14 photos + 233 positions
+  1855.258  t0268928 suivi ok score 1.00 pos -812,-2068 net 145 (11 ms) carte 14 photos + 237 positions
+  1855.266  photo 026_0096 à -812,-2067 (536 ko, 131 ms)
+  1855.436  t0269106 suivi ok score 1.00 pos -812,-2067 net 144 (11 ms) carte 15 photos + 240 positions
+  1855.597  t0269268 suivi ok score 0.93 pos -848,-2285 net 100 (11 ms) carte 15 photos + 243 positions
+  1855.766  t0269436 suivi ok score 0.95 pos -868,-2448 net 133 (11 ms) carte 15 photos + 247 positions
+  1855.884  envoyé lame_20261129_123525_eeq2026_0093.jpg (524 ko)
+  1855.948  t0269618 suivi ok score 1.00 pos -896,-2640 net 135 (10 ms) carte 15 photos + 250 positions
+  1856.101  t0269771 suivi ok score 1.00 pos -896,-2641 net 142 (10 ms) carte 15 photos + 253 positions
+  1856.280  t0269950 suivi ok score 1.00 pos -896,-2641 net 141 (10 ms) carte 15 photos + 257 positions
+  1856.432  photo 026_0097 à -896,-2641 (526 ko, 152 ms)
+  1856.442  t0270112 suivi ok score 1.00 pos -896,-2641 net 140 (11 ms) carte 16 photos + 260 positions
+  1856.612  t0270282 suivi ok score 0.99 pos -919,-2626 net 143 (11 ms) carte 16 photos + 263 positions
+  1856.779  t0270449 suivi ok score 0.98 pos -932,-2625 net 137 (10 ms) carte 16 photos + 267 positions
+  1856.944  t0270614 suivi ok score 0.97 pos -1098,-2577 net 129 (10 ms) carte 16 photos + 270 positions
+  1857.040  envoyé lame_20261129_123525_eeq2026_0094.jpg (489 ko)
+  1857.129  t0270799 suivi ok score 0.98 pos -1290,-2513 net 113 (10 ms) carte 16 photos + 273 positions
+  1857.293  t0270963 suivi ok score 1.00 pos -1386,-2481 net 142 (10 ms) carte 16 photos + 277 positions
+  1857.464  t0271134 suivi ok score 1.00 pos -1386,-2481 net 145 (10 ms) carte 16 photos + 280 positions
+  1857.554  envoyé lame_20261129_123525_eeq2026_0095.jpg (521 ko)
+  1857.625  t0271295 suivi ok score 1.00 pos -1386,-2481 net 146 (11 ms) carte 16 photos + 283 positions
+  1857.644  photo 026_0098 à -1386,-2481 (528 ko, 128 ms)
+  1857.792  t0271462 suivi ok score 1.00 pos -1386,-2481 net 145 (11 ms) carte 17 photos + 287 positions
+  1857.961  t0271631 suivi ok score 0.99 pos -1398,-2481 net 137 (11 ms) carte 17 photos + 290 positions
+  1858.104  envoyé lame_20261129_123525_eeq2026_0096.jpg (536 ko)
+  1858.142  t0271812 suivi ok score 0.99 pos -1434,-2466 net 139 (11 ms) carte 17 photos + 293 positions
+  1858.308  t0271978 suivi ok score 1.00 pos -1457,-2466 net 129 (11 ms) carte 17 photos + 297 positions
+  1858.470  t0272141 suivi ok score 0.97 pos -1482,-2450 net 134 (11 ms) carte 17 photos + 300 positions
+  1858.629  t0272299 suivi ok score 1.00 pos -1494,-2450 net 136 (10 ms) carte 17 photos + 300 positions
+  1858.806  t0272476 suivi ok score 1.00 pos -1494,-2450 net 138 (10 ms) carte 17 photos + 300 positions
+  1858.969  t0272639 suivi ok score 1.00 pos -1494,-2450 net 138 (10 ms) carte 17 photos + 300 positions
+  1859.136  t0272806 suivi ok score 0.97 pos -1482,-2322 net 140 (10 ms) carte 17 photos + 300 positions
+  1859.302  t0272972 suivi ok score 1.00 pos -1482,-2306 net 133 (10 ms) carte 17 photos + 300 positions
+  1859.476  t0273146 suivi ok score 0.99 pos -1470,-2275 net 133 (10 ms) carte 17 photos + 300 positions
+  1859.576  photo 026_0099 à -1470,-2279 (530 ko, 142 ms)
+  1859.621  t0273292 suivi ok score 0.97 pos -1459,-2211 net 134 (11 ms) carte 18 photos + 300 positions
+  1859.797  t0273467 suivi ok score 1.00 pos -1446,-2116 net 133 (10 ms) carte 18 photos + 300 positions
+  1859.958  t0273629 suivi ok score 1.00 pos -1446,-2116 net 136 (11 ms) carte 18 photos + 300 positions
+  1860.120  envoyé lame_20261129_123525_eeq2026_0097.jpg (526 ko)
+  1860.156  t0273827 suivi ok score 1.00 pos -1446,-2116 net 135 (11 ms) carte 18 photos + 300 positions
+  1860.164  photo 026_0100 à -1446,-2116 (536 ko, 119 ms)
+  1860.306  t0273976 suivi ok score 0.97 pos -1482,-2366 net 84 (10 ms) carte 19 photos + 300 positions
+  1860.477  t0274147 suivi ok score 0.95 pos -1505,-2529 net 143 (10 ms) carte 19 photos + 300 positions
+  1860.613  envoyé lame_20261129_123525_eeq2026_0098.jpg (528 ko)
+  1860.642  t0274312 suivi ok score 1.00 pos -1506,-2529 net 153 (10 ms) carte 19 photos + 300 positions
+  1860.825  t0274495 suivi ok score 1.00 pos -1506,-2529 net 152 (11 ms) carte 19 photos + 300 positions
+  1860.941  photo 026_0101 à -1506,-2529 (526 ko, 116 ms)
+  1860.972  t0274643 suivi ok score 1.00 pos -1506,-2529 net 147 (11 ms) carte 20 photos + 300 positions
+  1861.144  envoyé lame_20261129_123525_eeq2026_0099.jpg (530 ko)
+  1861.144  t0274815 suivi ok score 0.91 pos -1554,-2513 net 121 (11 ms) carte 20 photos + 300 positions
+  1861.316  t0274986 suivi ok score 1.00 pos -1685,-2481 net 130 (10 ms) carte 20 photos + 300 positions
+  1861.475  t0275146 suivi ok score 1.00 pos -1685,-2481 net 147 (11 ms) carte 20 photos + 300 positions
+  1861.662  t0275332 suivi ok score 1.00 pos -1685,-2481 net 149 (10 ms) carte 20 photos + 300 positions
+  1861.723  photo 026_0102 à -1685,-2481 (532 ko, 144 ms)
+  1861.807  t0275477 suivi ok score 0.99 pos -1685,-2481 net 146 (10 ms) carte 21 photos + 300 positions
+  1861.979  t0275649 suivi ok score 0.98 pos -1649,-2166 net 123 (10 ms) carte 21 photos + 300 positions
+  1862.144  t0275814 suivi ok score 0.99 pos -1617,-1973 net 136 (10 ms) carte 21 photos + 300 positions
+  1862.314  t0275984 suivi ok score 0.99 pos -1613,-1943 net 134 (10 ms) carte 21 photos + 300 positions
+  1862.490  t0276160 suivi ok score 1.00 pos -1613,-1941 net 139 (10 ms) carte 21 photos + 300 positions
+  1862.575  photo 026_0103 à -1613,-1941 (536 ko, 124 ms)
+  1862.642  t0276312 suivi ok score 1.00 pos -1613,-1941 net 141 (10 ms) carte 22 photos + 300 positions
+  1862.806  t0276476 suivi ok score 1.00 pos -1613,-1941 net 142 (11 ms) carte 22 photos + 300 positions
+  1862.979  t0276650 suivi ok score 1.00 pos -1613,-1941 net 142 (11 ms) carte 22 photos + 300 positions
+  1863.149  t0276819 suivi ok score 1.00 pos -1613,-1941 net 142 (11 ms) carte 22 photos + 300 positions
+  1863.320  t0276990 suivi ok score 1.00 pos -1613,-1941 net 142 (11 ms) carte 22 photos + 300 positions
+  1863.486  t0277156 suivi ok score 1.00 pos -1613,-1941 net 141 (10 ms) carte 22 photos + 300 positions
+  1863.658  t0277328 suivi ok score 1.00 pos -1613,-1941 net 141 (12 ms) carte 22 photos + 300 positions
+  1863.817  t0277487 suivi ok score 1.00 pos -1613,-1941 net 141 (11 ms) carte 22 photos + 300 positions
+  1863.971  envoyé lame_20261129_123525_eeq2026_0100.jpg (536 ko)
+  1863.987  t0277658 suivi ok score 0.99 pos -1622,-1941 net 143 (11 ms) carte 22 photos + 300 positions
+  1864.152  t0277822 suivi ok score 0.96 pos -1649,-1925 net 137 (10 ms) carte 22 photos + 300 positions
+  1864.319  t0277989 suivi ok score 1.00 pos -1709,-1909 net 132 (10 ms) carte 22 photos + 300 positions
+  1864.485  t0278155 suivi ok score 1.00 pos -1709,-1909 net 135 (11 ms) carte 22 photos + 300 positions
+  1864.653  t0278323 suivi ok score 1.00 pos -1709,-1909 net 136 (10 ms) carte 22 photos + 300 positions
+  1864.822  t0278492 suivi ok score 1.00 pos -1709,-1909 net 136 (11 ms) carte 22 photos + 300 positions
+  1864.990  t0278661 suivi ok score 1.00 pos -1709,-1909 net 136 (11 ms) carte 22 photos + 300 positions
+  1865.152  t0278822 suivi ok score 1.00 pos -1709,-1909 net 134 (10 ms) carte 22 photos + 300 positions
+  1865.321  t0278991 suivi ok score 0.94 pos -1673,-1707 net 102 (10 ms) carte 22 photos + 300 positions
+  1865.491  t0279161 suivi ok score 0.99 pos -1649,-1512 net 132 (10 ms) carte 22 photos + 300 positions
+  1865.640  envoyé lame_20261129_123525_eeq2026_0101.jpg (526 ko)
+  1865.652  t0279322 suivi ok score 1.00 pos -1649,-1511 net 135 (10 ms) carte 22 photos + 300 positions
+  1865.822  t0279492 suivi ok score 1.00 pos -1649,-1511 net 137 (10 ms) carte 22 photos + 300 positions
+  1865.938  photo 026_0104 à -1649,-1511 (541 ko, 115 ms)
+  1865.974  t0279644 suivi ok score 1.00 pos -1649,-1511 net 137 (11 ms) carte 23 photos + 300 positions
+  1866.145  t0279815 suivi ok score 1.00 pos -1649,-1511 net 138 (10 ms) carte 23 photos + 300 positions
+  1866.322  t0279991 suivi ok score 1.00 pos -1649,-1511 net 138 (12 ms) carte 23 photos + 300 positions
+  1866.378  envoyé lame_20261129_123525_eeq2026_0102.jpg (532 ko)
+  1866.489  t0280159 suivi ok score 1.00 pos -1649,-1511 net 137 (12 ms) carte 23 photos + 300 positions
+  1866.663  t0280333 suivi ok score 1.00 pos -1649,-1511 net 138 (13 ms) carte 23 photos + 300 positions
+  1866.825  t0280495 suivi ok score 0.96 pos -1673,-1500 net 133 (12 ms) carte 23 photos + 300 positions
+  1867.011  t0280681 suivi ok score 1.00 pos -1721,-1484 net 133 (13 ms) carte 23 photos + 300 positions
+  1867.175  t0280845 suivi ok score 1.00 pos -1733,-1479 net 135 (12 ms) carte 23 photos + 300 positions
+  1867.341  t0281011 suivi ok score 1.00 pos -1733,-1479 net 136 (12 ms) carte 23 photos + 300 positions
+  1867.506  t0281176 suivi ok score 0.85 pos -1724,-1434 net 99 (12 ms) carte 23 photos + 300 positions
+  1867.675  t0281345 suivi ok score 0.95 pos -1685,-1149 net 127 (12 ms) carte 23 photos + 300 positions
+  1867.845  t0281514 suivi ok score 0.97 pos -1673,-1097 net 131 (11 ms) carte 23 photos + 300 positions
+  1868.011  t0281681 suivi ok score 0.94 pos -1662,-1006 net 131 (11 ms) carte 23 photos + 300 positions
+  1868.103  photo 026_0105 à -1673,-1048 (538 ko, 140 ms)
+  1868.169  t0281839 suivi ok score 0.97 pos -1661,-925 net 128 (12 ms) carte 24 photos + 300 positions
+  1868.333  t0282003 suivi ok score 0.99 pos -1649,-825 net 129 (12 ms) carte 24 photos + 300 positions
+  1868.503  t0282173 suivi ok score 0.98 pos -1637,-777 net 128 (12 ms) carte 24 photos + 300 positions
+  1868.681  t0282351 suivi ok score 0.97 pos -1618,-606 net 139 (12 ms) carte 24 photos + 300 positions
+  1868.684  photo 026_0106 à -1637,-745 (515 ko, 137 ms)
+  1868.856  t0282526 suivi ok score 1.00 pos -1605,-558 net 141 (12 ms) carte 25 photos + 300 positions
+  1869.024  t0282694 suivi ok score 1.00 pos -1605,-558 net 142 (12 ms) carte 25 photos + 300 positions
+  1869.164  photo 026_0107 à -1605,-558 (533 ko, 126 ms)
+  1869.206  t0282876 suivi ok score 1.00 pos -1605,-558 net 142 (12 ms) carte 26 photos + 300 positions
+  1869.369  t0283039 suivi ok score 1.00 pos -1605,-558 net 142 (12 ms) carte 26 photos + 300 positions
+  1869.530  t0283200 suivi ok score 0.96 pos -1915,-479 net 108 (12 ms) carte 26 photos + 300 positions
+  1869.707  t0283378 suivi ok score 0.98 pos -2168,-430 net 112 (12 ms) carte 26 photos + 300 positions
+  1869.800  envoyé lame_20261129_123525_eeq2026_0103.jpg (536 ko)
+  1869.873  t0283543 suivi ok score 1.00 pos -2310,-399 net 141 (11 ms) carte 26 photos + 300 positions
+  1870.042  t0283712 suivi ok score 1.00 pos -2310,-399 net 142 (11 ms) carte 26 photos + 300 positions
+  1870.210  t0283880 suivi ok score 1.00 pos -2310,-399 net 142 (12 ms) carte 26 photos + 300 positions
+  1870.247  photo 026_0108 à -2310,-399 (538 ko, 137 ms)
+  1870.332  envoyé lame_20261129_123525_eeq2026_0104.jpg (541 ko)
+  1870.363  t0284033 suivi ok score 0.96 pos -2251,49 net 122 (11 ms) carte 27 photos + 300 positions
+  1870.535  t0284205 suivi ok score 0.95 pos -2230,163 net 135 (12 ms) carte 27 photos + 300 positions
+  1870.704  t0284374 suivi ok score 0.98 pos -2193,462 net 129 (12 ms) carte 27 photos + 300 positions
+  1870.821  envoyé lame_20261129_123525_eeq2026_0105.jpg (538 ko)
+  1870.876  t0284546 suivi ok score 0.98 pos -2167,654 net 138 (12 ms) carte 27 photos + 300 positions
+  1871.040  t0284710 suivi ok score 0.93 pos -2107,1168 net 132 (11 ms) carte 27 photos + 300 positions
+  1871.214  t0284884 suivi ok score 0.99 pos -2083,1246 net 136 (12 ms) carte 27 photos + 300 positions
+  1871.375  t0285045 suivi ok score 0.92 pos -2072,1325 net 141 (11 ms) carte 27 photos + 300 positions
+  1871.554  t0285223 suivi ok score 0.96 pos -2048,1517 net 134 (12 ms) carte 27 photos + 300 positions
+  1871.577  photo 026_0109 à -2071,1360 (504 ko, 138 ms)
+  1871.717  t0285387 suivi ok score 0.97 pos -2039,1598 net 136 (12 ms) carte 28 photos + 300 positions
+  1871.881  t0285551 suivi ok score 0.99 pos -2024,1694 net 139 (12 ms) carte 28 photos + 300 positions
+  1872.061  photo 026_0110 à -2023,1705 (529 ko, 127 ms)
+  1872.073  t0285743 suivi ok score 0.96 pos -2015,1761 net 138 (12 ms) carte 29 photos + 300 positions
+  1872.094  envoyé lame_20261129_123525_eeq2026_0106.jpg (515 ko)
+  1872.234  t0285903 suivi ok score 0.94 pos -2012,1815 net 140 (12 ms) carte 29 photos + 300 positions
+  1872.412  t0286082 suivi ok score 0.96 pos -1989,1948 net 135 (12 ms) carte 29 photos + 300 positions
+  1872.460  photo 026_0111 à -2000,1869 (509 ko, 136 ms)
+  1872.553  envoyé lame_20261129_123525_eeq2026_0107.jpg (533 ko)
+  1872.577  t0286247 suivi ok score 0.93 pos -1976,2071 net 130 (12 ms) carte 30 photos + 300 positions
+  1872.660  photo 026_0112 à -1979,2028 (498 ko, 144 ms)
+  1872.730  t0286400 suivi ok score 0.92 pos -1956,2165 net 145 (12 ms) carte 31 photos + 300 positions
+  1872.909  t0286579 suivi ok score 0.99 pos -1953,2192 net 145 (12 ms) carte 31 photos + 300 positions
+  1873.069  t0286739 suivi ok score 1.00 pos -1953,2192 net 147 (12 ms) carte 31 photos + 300 positions
+  1873.075  photo 026_0113 à -1953,2192 (535 ko, 123 ms)
+  1873.142  envoyé lame_20261129_123525_eeq2026_0108.jpg (538 ko)
+  1873.238  t0286908 suivi ok score 1.00 pos -1953,2192 net 146 (12 ms) carte 32 photos + 300 positions
+  1873.398  t0287068 suivi ok score 1.00 pos -1953,2192 net 146 (12 ms) carte 32 photos + 300 positions
+  1873.577  t0287246 suivi ok score 0.91 pos -1833,2165 net 124 (12 ms) carte 32 photos + 300 positions
+  1873.668  envoyé lame_20261129_123525_eeq2026_0109.jpg (504 ko)
+  1873.747  t0287417 suivi ok score 0.95 pos -1535,2114 net 121 (12 ms) carte 32 photos + 300 positions
+  1873.907  t0287576 suivi ok score 0.99 pos -1452,2096 net 136 (11 ms) carte 32 photos + 300 positions
+  1874.079  t0287749 suivi ok score 0.96 pos -1355,2082 net 140 (11 ms) carte 32 photos + 300 positions
+  1874.260  t0287929 suivi ok score 1.00 pos -1343,2080 net 140 (11 ms) carte 32 photos + 300 positions
+  1874.308  photo 026_0114 à -1344,2080 (525 ko, 148 ms)
+  1874.415  t0288085 suivi ok score 1.00 pos -1344,2080 net 142 (12 ms) carte 33 photos + 300 positions
+  1874.593  t0288263 suivi ok score 0.93 pos -1286,2464 net 124 (11 ms) carte 33 photos + 300 positions
+  1874.753  t0288423 suivi ok score 1.00 pos -1284,2511 net 142 (12 ms) carte 33 photos + 300 positions
+  1874.799  envoyé lame_20261129_123525_eeq2026_0110.jpg (529 ko)
+  1874.927  t0288597 suivi ok score 1.00 pos -1284,2511 net 142 (14 ms) carte 33 photos + 300 positions
+  1875.096  t0288766 suivi ok score 0.99 pos -1284,2511 net 140 (13 ms) carte 33 photos + 300 positions
+  1875.106  photo 026_0115 à -1284,2511 (520 ko, 144 ms)
+  1875.197  envoyé lame_20261129_123525_eeq2026_0111.jpg (509 ko)
+  1875.267  t0288937 suivi ok score 0.97 pos -1021,2479 net 126 (12 ms) carte 34 photos + 300 positions
+  1875.439  t0289108 suivi ok score 0.98 pos -746,2433 net 123 (11 ms) carte 34 photos + 300 positions
+  1875.609  t0289280 suivi ok score 0.93 pos -468,2401 net 105 (11 ms) carte 34 photos + 300 positions
+  1875.689  envoyé lame_20261129_123525_eeq2026_0112.jpg (498 ko)
+  1875.784  t0289454 suivi ok score 0.96 pos -208,2367 net 126 (12 ms) carte 34 photos + 300 positions
+  1875.951  t0289621 suivi ok score 0.99 pos 43,2324 net 126 (12 ms) carte 34 photos + 300 positions
+  1876.117  t0289787 suivi ok score 1.00 pos 124,2320 net 135 (12 ms) carte 34 photos + 300 positions
+  1876.130  envoyé lame_20261129_123525_eeq2026_0113.jpg (535 ko)
+  1876.283  t0289953 suivi ok score 0.98 pos 127,2320 net 139 (11 ms) carte 34 photos + 300 positions
+  1876.421  photo 026_0116 à 127,2320 (509 ko, 137 ms)
+  1876.451  t0290121 suivi ok score 0.99 pos 183,2320 net 129 (12 ms) carte 35 photos + 300 positions
+  1876.624  t0290294 suivi ok score 0.97 pos 255,2304 net 124 (12 ms) carte 35 photos + 300 positions
+  1876.770  photo 026_0117 à 255,2304 (503 ko, 146 ms)
+  1876.810  t0290480 suivi ok score 1.00 pos 318,2300 net 126 (13 ms) carte 36 photos + 300 positions
+  1876.973  t0290643 suivi ok score 1.00 pos 318,2304 net 124 (12 ms) carte 36 photos + 300 positions
+  1877.000  envoyé lame_20261129_123525_eeq2026_0114.jpg (525 ko)
+  1877.147  t0290817 suivi ok score 0.98 pos 341,2399 net 126 (12 ms) carte 36 photos + 300 positions
+  1877.308  t0290978 suivi ok score 0.93 pos 342,2410 net 131 (12 ms) carte 36 photos + 300 positions
+  1877.481  t0291151 suivi ok score 0.99 pos 362,2547 net 124 (12 ms) carte 36 photos + 300 positions
+  1877.644  t0291314 suivi ok score 0.97 pos 641,2511 net 120 (11 ms) carte 36 photos + 300 positions
+  1877.810  t0291480 suivi ok score 0.95 pos 904,2479 net 100 (11 ms) carte 36 photos + 300 positions
+  1877.979  t0291649 suivi ok score 0.97 pos 1284,2417 net 116 (10 ms) carte 36 photos + 300 positions
+  1878.145  t0291815 suivi ok score 0.99 pos 1426,2401 net 107 (12 ms) carte 36 photos + 300 positions
+  1878.314  t0291984 suivi ok score 0.98 pos 1617,2374 net 114 (11 ms) carte 36 photos + 300 positions
+  1878.476  t0292146 suivi ok score 1.00 pos 1665,2369 net 116 (12 ms) carte 36 photos + 300 positions
+  1878.643  t0292313 suivi ok score 0.97 pos 1677,2369 net 126 (12 ms) carte 36 photos + 300 positions
+  1878.809  t0292479 suivi ok score 1.00 pos 1749,2353 net 117 (12 ms) carte 36 photos + 300 positions
+  1878.979  t0292649 suivi ok score 1.00 pos 1749,2353 net 116 (12 ms) carte 36 photos + 300 positions
+  1879.158  t0292828 suivi ok score 0.88 pos 1686,1891 net 82 (11 ms) carte 36 photos + 300 positions
+  1879.201  photo 026_0118 à 1749,2353 (382 ko, 159 ms)
+  1879.323  t0292993 suivi ok score 1.00 pos 1677,1827 net 126 (12 ms) carte 37 photos + 300 positions
+  1879.482  t0293152 suivi ok score 1.00 pos 1677,1827 net 125 (12 ms) carte 37 photos + 300 positions
+  1879.648  t0293318 suivi ok score 1.00 pos 1677,1827 net 126 (12 ms) carte 37 photos + 300 positions
+  1879.666  photo 026_0119 à 1677,1827 (479 ko, 136 ms)
+  1879.810  t0293480 suivi ok score 0.99 pos 1853,1800 net 112 (12 ms) carte 38 photos + 300 positions
+  1879.963  envoyé lame_20261129_123525_eeq2026_0115.jpg (520 ko)
+  1879.982  t0293652 suivi ok score 0.99 pos 2251,1747 net 111 (11 ms) carte 38 photos + 300 positions
+  1880.148  t0293818 suivi ok score 0.98 pos 2251,1668 net 107 (11 ms) carte 38 photos + 300 positions
+  1880.326  t0293996 suivi ok score 0.98 pos 2204,1365 net 102 (11 ms) carte 38 photos + 300 positions
+  1880.486  envoyé lame_20261129_123525_eeq2026_0116.jpg (509 ko)
+  1880.492  t0294162 suivi ok score 1.00 pos 2191,1253 net 117 (11 ms) carte 38 photos + 300 positions
+  1880.654  t0294324 suivi ok score 0.98 pos 2180,1220 net 109 (11 ms) carte 38 photos + 300 positions
+  1880.830  t0294500 suivi ok score 0.98 pos 2107,600 net 59 (11 ms) carte 38 photos + 300 positions
+  1880.992  t0294662 suivi ok score 1.00 pos 2080,426 net 123 (12 ms) carte 38 photos + 300 positions
+  1881.155  envoyé lame_20261129_123525_eeq2026_0117.jpg (503 ko)
+  1881.166  t0294836 suivi ok score 1.00 pos 2080,426 net 123 (12 ms) carte 38 photos + 300 positions
+  1881.327  t0294997 suivi ok score 1.00 pos 2071,398 net 117 (12 ms) carte 38 photos + 300 positions
+  1881.348  photo 026_0120 à 2080,410 (478 ko, 120 ms)
+  1881.486  t0295156 suivi ok score 1.00 pos 2072,367 net 114 (12 ms) carte 39 photos + 300 positions
+  1881.646  t0295316 suivi ok score 1.00 pos 2060,351 net 119 (12 ms) carte 39 photos + 300 positions
+  1881.669  envoyé lame_20261129_123525_eeq2026_0118.jpg (382 ko)
+  1881.834  t0295504 suivi ok score 0.95 pos 2060,304 net 120 (13 ms) carte 39 photos + 300 positions
+  1881.999  t0295669 suivi ok score 0.98 pos 2037,112 net 119 (12 ms) carte 39 photos + 300 positions
+  1882.014  photo 026_0121 à 2049,256 (453 ko, 138 ms)
+  1882.167  t0295837 suivi ok score 0.99 pos 2013,-42 net 123 (12 ms) carte 40 photos + 300 positions
+  1882.345  t0296015 suivi ok score 0.98 pos 1989,-223 net 115 (11 ms) carte 40 photos + 300 positions
+  1882.511  t0296181 suivi ok score 0.94 pos 1965,-398 net 115 (12 ms) carte 40 photos + 300 positions
+  1882.563  envoyé lame_20261129_123525_eeq2026_0119.jpg (479 ko)
+  1882.677  t0296347 suivi ok score 0.93 pos 1933,-606 net 93 (12 ms) carte 40 photos + 300 positions
+  1882.846  t0296516 suivi ok score 0.98 pos 1905,-809 net 120 (11 ms) carte 40 photos + 300 positions
+  1883.008  t0296678 suivi ok score 0.97 pos 1882,-955 net 105 (11 ms) carte 40 photos + 300 positions
+  1883.057  envoyé lame_20261129_123525_eeq2026_0120.jpg (478 ko)
+  1883.177  t0296847 suivi ok score 0.94 pos 1858,-1197 net 119 (12 ms) carte 40 photos + 300 positions
+  1883.344  t0297014 suivi ok score 0.95 pos 1823,-1433 net 93 (12 ms) carte 40 photos + 300 positions
+  1883.509  t0297179 suivi ok score 0.96 pos 1738,-1991 net 76 (12 ms) carte 40 photos + 300 positions
+  1883.570  envoyé lame_20261129_123525_eeq2026_0121.jpg (453 ko)
+  1883.677  t0297346 suivi ok score 0.95 pos 1707,-2309 net 91 (10 ms) carte 40 photos + 300 positions
+  1883.809  photo en mouvement lent (69 % du champ, 23 u/s)
+  1883.844  t0297514 suivi ok score 0.95 pos 1679,-2547 net 121 (12 ms) carte 40 photos + 300 positions
+  1883.945  photo 026_0122 à 1680,-2537 (404 ko, 136 ms)
+  1884.022  t0297692 suivi ok score 1.00 pos 1632,-2927 net 114 (12 ms) carte 41 photos + 300 positions
+  1884.183  t0297853 suivi ok score 1.00 pos 1632,-2927 net 121 (12 ms) carte 41 photos + 300 positions
+  1884.360  t0298030 suivi ok score 1.00 pos 1632,-2927 net 121 (12 ms) carte 41 photos + 300 positions
+  1884.443  photo 026_0123 à 1632,-2927 (472 ko, 140 ms)
+  1884.518  envoyé lame_20261129_123525_eeq2026_0122.jpg (404 ko)
+  1884.538  t0298208 suivi ok score 1.00 pos 1632,-2927 net 122 (12 ms) carte 42 photos + 300 positions
+  1884.704  t0298374 suivi ok score 1.00 pos 1632,-2927 net 122 (13 ms) carte 42 photos + 300 positions
+  1884.876  t0298546 suivi ok score 1.00 pos 1632,-2927 net 122 (12 ms) carte 42 photos + 300 positions
+  1885.047  t0298717 suivi ok score 1.00 pos 1632,-2927 net 122 (12 ms) carte 42 photos + 300 positions
+  1885.210  t0298880 suivi ok score 1.00 pos 1632,-2927 net 122 (12 ms) carte 42 photos + 300 positions
+  1885.379  t0299049 suivi ok score 1.00 pos 1632,-2927 net 121 (13 ms) carte 42 photos + 300 positions
+  1885.547  t0299217 suivi ok score 1.00 pos 1632,-2927 net 121 (12 ms) carte 42 photos + 300 positions
+  1885.716  t0299385 suivi ok score 1.00 pos 1632,-2927 net 122 (12 ms) carte 42 photos + 300 positions
+  1885.881  t0299551 suivi ok score 1.00 pos 1632,-2927 net 121 (12 ms) carte 42 photos + 300 positions
+  1886.047  t0299717 suivi ok score 1.00 pos 1632,-2927 net 121 (12 ms) carte 42 photos + 300 positions
+  1886.215  t0299885 suivi ok score 1.00 pos 1632,-2927 net 121 (13 ms) carte 42 photos + 300 positions
+  1886.387  t0300057 suivi ok score 1.00 pos 1632,-2927 net 121 (15 ms) carte 42 photos + 300 positions
+  1886.554  t0300223 suivi ok score 1.00 pos 1632,-2927 net 121 (14 ms) carte 42 photos + 300 positions
+  1886.718  t0300388 suivi ok score 1.00 pos 1632,-2927 net 121 (14 ms) carte 42 photos + 300 positions
+  1886.884  t0300554 suivi ok score 1.00 pos 1632,-2927 net 121 (14 ms) carte 42 photos + 300 positions
+  1887.052  t0300721 suivi ok score 1.00 pos 1632,-2927 net 121 (14 ms) carte 42 photos + 300 positions
+  1887.219  t0300889 suivi ok score 1.00 pos 1632,-2927 net 121 (14 ms) carte 42 photos + 300 positions
+  1887.386  t0301056 suivi ok score 1.00 pos 1632,-2927 net 121 (15 ms) carte 42 photos + 300 positions
+  1887.552  t0301222 suivi ok score 1.00 pos 1632,-2927 net 121 (14 ms) carte 42 photos + 300 positions
+  1887.723  t0301392 suivi ok score 1.00 pos 1632,-2927 net 121 (14 ms) carte 42 photos + 300 positions
+  1887.900  t0301570 suivi ok score 1.00 pos 1632,-2927 net 121 (15 ms) carte 42 photos + 300 positions
+  1888.070  t0301740 suivi ok score 1.00 pos 1632,-2927 net 121 (14 ms) carte 42 photos + 300 positions
+  1888.236  t0301906 suivi ok score 1.00 pos 1632,-2927 net 121 (15 ms) carte 42 photos + 300 positions
+  1888.409  t0302079 suivi ok score 1.00 pos 1632,-2927 net 121 (14 ms) carte 42 photos + 300 positions
+  1888.600  t0302270 suivi ok score 1.00 pos 1632,-2927 net 121 (14 ms) carte 42 photos + 300 positions
+  1888.768  t0302437 suivi ok score 1.00 pos 1632,-2927 net 121 (14 ms) carte 42 photos + 300 positions
+  1888.936  t0302605 suivi ok score 0.99 pos 1632,-2927 net 125 (14 ms) carte 42 photos + 300 positions

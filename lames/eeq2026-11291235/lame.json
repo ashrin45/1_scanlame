@@ -22,7 +22,17 @@
  "stage": null,
  "stage_cal": null,
  "stage_obs": null,
- "children": [],
+ "children": [
+  {
+   "slug": "eeq2026-obj-x50-11291235",
+   "transform": [
+    0.19960899349232608,
+    -0.0005600303701406488,
+    1033.1960356958323,
+    1996.1716538610403
+   ]
+  }
+ ],
  "quality": {
   "grade": "A",
   "notes": [],
